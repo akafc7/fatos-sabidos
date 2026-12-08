@@ -41,9 +41,9 @@ def _trilha(dur, volume):
 
 def montar(mudo, mp3, saida, cfg, dur, impactos=()):
     filtros = [_trilha(dur, cfg["musica"]["volume"]),
-               "[1:a]highpass=f=70,bass=g=5:f=120,treble=g=3:f=3200,"
-               "acompressor=threshold=-24dB:ratio=6:attack=3:release=60:makeup=6,"
-               "asoftclip=type=tanh:threshold=0.7,loudnorm=I=-13:TP=-1.0:LRA=6,apad[voz]"]
+               "[1:a]highpass=f=70,bass=g=3:f=120,treble=g=2:f=3200,"
+               "acompressor=threshold=-22dB:ratio=4:attack=5:release=80:makeup=4,"
+               "loudnorm=I=-13:TP=-1.0:LRA=6,apad[voz]"]
     # pancada grave em cada momento de impacto (marca, faixas e palavras grandes)
     golpes = "+".join(f"0.9*sin(2*PI*(46+40*exp(-9*(t-{t:.2f})))*(t-{t:.2f}))*exp(-5*(t-{t:.2f}))*gt(t,{t:.2f})"
                       for t in impactos) or "0"
