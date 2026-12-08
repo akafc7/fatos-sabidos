@@ -44,3 +44,4 @@ Novos objetos: acrescentar uma função em `ITENS` no arquivo `tiktok/animacao/p
 - `tk.py` — `produzir DATA [ID]` e `agendar DATA` (`--teste` não envia nada).
 - `tiktok/animacao/palco.html` + `filmar.js` — motor da animação (Chromium via Playwright -> ffmpeg).
 - `config.json` — voz, horários, opções do TikTok.
+- `assets/logo/logo-perfil.png` — foto de perfil escolhida pelo dono (boneco + balão com exclamação); fonte em `assets/logo/logo2.html` (opção G).
