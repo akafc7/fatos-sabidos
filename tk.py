@@ -45,7 +45,7 @@ def produzir(dia, so=None):
             {"fala": canal + ".", "limpo": True, "itens": [{"tipo": "marca", "t": canal}]}, *v["cenas"]]}
         texto = " ".join(c["fala"] for c in v["cenas"])
         palavras = voz.narrar(texto, mp3, CFG["voz"])
-        dur = render.duracao(mp3) + 0.9
+        dur = render.duracao(mp3) + 0.5
         dados = render.linha_do_tempo(v, palavras, dur)
         _salvar(base + ".json", dados)
         render.filmar(base + ".json", base + ".mudo.mp4", CFG["video"]["fps"])

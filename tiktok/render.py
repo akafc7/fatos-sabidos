@@ -17,7 +17,7 @@ def linha_do_tempo(video, palavras, dur):
     cenas, cursor = [], 0
     for c in video["cenas"]:
         ini = next((p["ini"] for p in palavras if p.get("pos", -1) >= cursor), dur)
-        cenas.append({**c, "ini": max(0.0, ini - 0.08)})
+        cenas.append({**c, "ini": max(0.0, ini - 0.04)})
         cursor += len(c["fala"]) + 1
     cenas[0]["ini"] = 0.0
     for a, b in zip(cenas, cenas[1:] + [{"ini": dur}]):

@@ -13,7 +13,8 @@ Meta: 3 vídeos por dia, agendados via Postiz.
 Se a narração ou o agendamento falhar, não inventar resultado: relatar o erro.
 
 ## Regras de roteiro
-- 80 a 110 palavras (33 a 45 s), divididas em 13 a 18 cenas. Cada cena = uma frase curta (`fala`) de 1,5 a 4 s.
+- Ritmo (pedido do dono): fala rápida e contínua, sem pausas — o `tk.py` corta o silêncio entre frases (corte seco). Não desacelerar a voz nem inserir respiros.
+- 110 a 150 palavras (28 a 40 s), divididas em 16 a 24 cenas. Cada cena = uma frase curta (`fala`) de 1 a 2,5 s.
 - Tom (pedido do dono): agressivo, choque de realidade, linguagem popular de rua ("tá", "pra", "parada", "vacilo"). Palavrão liberado (porra, caralho, merda, foda-se), 2 a 4 por vídeo, onde dá peso — não em toda frase. A bronca é contra a desculpa e a preguiça, nunca contra grupos de pessoas, e nada de incentivar violência ou autoagressão.
 - Usar exclamação nas ordens: é o que deixa a voz mais dura.
 - A abertura "Desconforto Diário." e o selo do canal são inseridos automaticamente pelo `tk.py` (campo `canal` do `config.json`); não escrever nos roteiros.
