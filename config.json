@@ -1,0 +1,22 @@
+{
+  "fuso": "America/Sao_Paulo",
+  "horarios": ["07:10", "12:10", "19:40"],
+  "voz": {"nome": "pt-BR-AntonioNeural", "velocidade": "+6%", "tom": "-3Hz"},
+  "video": {"largura": 1080, "altura": 1920, "fps": 30},
+  "legenda": {"fonte": "Inter ExtraBold", "tamanho": 104, "destaque": "#FFD60A", "max_palavras": 3, "max_letras": 16},
+  "musica": {"volume": 0.10},
+  "tiktok": {
+    "privacidade": "PUBLIC_TO_EVERYONE",
+    "permitir_duet": true,
+    "permitir_stitch": true,
+    "permitir_comentarios": true,
+    "rotulo_ia": true
+  },
+  "paletas": {
+    "brasa":   ["#0b0b0f", "#3a0d0d", "#b3410e", "#14080a"],
+    "oceano":  ["#05070f", "#0c2a4a", "#12626e", "#070b1a"],
+    "aurora":  ["#07060f", "#2a1458", "#0e5a4f", "#0a0714"],
+    "ouro":    ["#0a0907", "#3b2a08", "#8a6a12", "#120d05"],
+    "grafite": ["#060607", "#1c1f26", "#3a4150", "#0c0d10"]
+  }
+}
