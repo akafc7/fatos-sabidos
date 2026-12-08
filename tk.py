@@ -41,8 +41,10 @@ def produzir(dia, so=None):
         base = os.path.join(pasta, v["id"])
         mp3, mp4 = base + ".mp3", base + ".mp4"
         canal = CFG["canal"]
+        marca = {"tipo": "marca", "t": canal, "sub": [x.upper() for x in CFG["slogan"]]}
         v = {**v, "selo": canal.upper(), "cenas": [
-            {"fala": canal + ".", "limpo": True, "itens": [{"tipo": "marca", "t": canal}]}, *v["cenas"]]}
+            {"fala": canal + ".", "limpo": True, "itens": [marca]}, *v["cenas"],
+            {"fala": f"{canal}. {' '.join(CFG['slogan'])}", "limpo": True, "itens": [marca]}]}
         texto = " ".join(c["fala"] for c in v["cenas"])
         palavras = voz.narrar(texto, mp3, CFG["voz"])
         dur = render.duracao(mp3) + 0.5

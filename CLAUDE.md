@@ -18,7 +18,7 @@ Se a narração ou o agendamento falhar, não inventar resultado: relatar o erro
 - Tom (pedido do dono): agressivo, choque de realidade, linguagem popular de rua ("tá", "pra", "parada", "vacilo"). Palavrão liberado (porra, caralho, merda, foda-se), 2 a 4 por vídeo, onde dá peso — não em toda frase. A bronca é contra a desculpa e a preguiça, nunca contra grupos de pessoas, e nada de incentivar violência ou autoagressão.
 - Voz escolhida pelo dono: Antonio (pt-BR nativa), +16%, sem alterar tom nem saturar — ele rejeitou as multilíngues por sotaque de gringo e a versão tratada por soar robótica. Não mudar sem pedido.
 - Usar exclamação nas ordens: é o que deixa a voz mais dura.
-- A abertura "Desconforto Diário." e o selo do canal são inseridos automaticamente pelo `tk.py` (campo `canal` do `config.json`); não escrever nos roteiros.
+- Slogan: "Desconforto Diário. Coisas que você não quer ouvir, mas precisa escutar." A abertura (nome + slogan na tela), o encerramento (nome + slogan narrados) e o selo são inseridos automaticamente pelo `tk.py` a partir de `canal` e `slogan` no `config.json`; não escrever nos roteiros.
 - Cena 1 é o gancho: uma ordem ou provocação de 1 a 5 palavras, com `banner` em `zoom` (até 16 letras com `fs` 66; mais curto pode ir até `fs` 100).
 - Meio: dor que a pessoa reconhece -> virada ("Mas presta atenção") -> regra ou passos concretos.
 - Final: duas cenas `limpo` com texto `grande`; a última é uma palavra só (AGORA, HOJE, VOLTA). A chamada (salvar, comentar, enviar) vai na legenda do post, não na narração.

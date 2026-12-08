@@ -1,4 +1,9 @@
 {
+  "canal": "Desconforto Diário",
+  "slogan": [
+    "Coisas que você não quer ouvir,",
+    "mas precisa escutar."
+  ],
   "fuso": "America/Sao_Paulo",
   "horarios": [
     "07:10",
@@ -24,6 +29,5 @@
     "permitir_stitch": true,
     "permitir_comentarios": true,
     "rotulo_ia": true
-  },
-  "canal": "Desconforto Diário"
+  }
 }
