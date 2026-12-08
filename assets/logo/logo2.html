@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;font-weight:900;src:url(../fontes/montserrat-latin-900-normal.woff2)}
+@font-face{font-family:M;font-weight:800;src:url(../fontes/montserrat-latin-800-normal.woff2)}
+body{margin:0;background:#222;display:flex}svg{display:block;font-family:M}
+</style></head><body>
+<svg width="0" height="0"><defs>
+<radialGradient id="l" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#262626"/><stop offset=".65" stop-color="#0a0a0a"/><stop offset="1" stop-color="#000"/></radialGradient>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12" result="x"/><feColorMatrix in="x" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .7 0" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<path id="arcoT" d="M540,540 m-330,0 a330,330 0 0 1 660,0"/><path id="arcoB" d="M540,540 m-372,0 a372,372 0 0 0 744,0"/></defs></svg>
+
+<svg id="D" width="1080" height="1080" viewBox="0 0 1080 1080"><rect width="1080" height="1080" fill="url(#l)"/>
+<circle cx="540" cy="540" r="440" fill="none" stroke="#f2f2f2" stroke-width="10"/><circle cx="540" cy="540" r="262" fill="none" stroke="#f2f2f2" stroke-width="5"/>
+<text font-size="74" font-weight="900" fill="#f2f2f2" letter-spacing="10"><textPath href="#arcoT" startOffset="50%" text-anchor="middle">DESCONFORTO</textPath></text>
+<text font-size="74" font-weight="900" fill="#f2f2f2" letter-spacing="22"><textPath href="#arcoB" startOffset="50%" text-anchor="middle">DIÁRIO</textPath></text>
+<path d="M585,330 L430,570 H535 L495,750 L655,500 H548 Z" fill="#f2f2f2" filter="url(#b)"/>
+<circle cx="182" cy="560" r="10" fill="#f2f2f2"/><circle cx="898" cy="560" r="10" fill="#f2f2f2"/></svg>
+
+<svg id="E" width="1080" height="1080" viewBox="0 0 1080 1080"><rect width="1080" height="1080" fill="#f2f2f2"/>
+<path d="M540,215 L875,790 H205 Z" fill="#0a0a0a" stroke="#0a0a0a" stroke-width="50" stroke-linejoin="round"/>
+<rect x="505" y="390" width="70" height="230" rx="18" fill="#f2f2f2"/><circle cx="540" cy="700" r="42" fill="#f2f2f2"/></svg>
+
+<svg id="F" width="1080" height="1080" viewBox="0 0 1080 1080"><rect width="1080" height="1080" fill="url(#l)"/>
+<g fill="none" stroke="#f2f2f2" stroke-width="34" stroke-linecap="round" filter="url(#b)">
+<circle cx="540" cy="580" r="235"/><path d="M540,440 V580 L640,640" stroke-width="30"/>
+<path d="M300,400 a150,150 0 0 1 150,-150 M780,400 a150,150 0 0 0 -150,-150"/><path d="M400,780 L350,850 M680,780 L730,850"/>
+<path d="M160,300 L110,250 M130,420 L60,410 M920,300 L970,250 M950,420 L1020,410" stroke-width="20"/></g></svg>
+
+<svg id="G" width="1080" height="1080" viewBox="0 0 1080 1080"><rect width="1080" height="1080" fill="url(#l)"/>
+<g fill="#f2f2f2" filter="url(#b)"><circle cx="400" cy="470" r="92"/><path d="M272,860 V700 a128,128 0 0 1 256,0 V860 z"/></g>
+<g filter="url(#b)"><path d="M560,190 h300 a30,30 0 0 1 30,30 v270 a30,30 0 0 1 -30,30 h-170 l-90,80 l20,-80 h-60 a30,30 0 0 1 -30,-30 v-270 a30,30 0 0 1 30,-30 z" fill="#f2f2f2"/></g>
+<rect x="682" y="240" width="56" height="150" rx="14" fill="#0a0a0a"/><circle cx="710" cy="445" r="32" fill="#0a0a0a"/></svg>
+</body></html>
