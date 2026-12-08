@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
 """Pipeline TikTok.  Uso:
-  python tk.py produzir 2026-12-08        # narra + renderiza os roteiros do dia
+  python tk.py produzir 2026-12-08        # narra + anima os roteiros do dia (ID opcional: só um)
   python tk.py agendar  2026-12-08        # envia e agenda no TikTok (Postiz)
   python tk.py agendar  2026-12-08 --teste  # mostra o que seria agendado, sem enviar
 """
 import json
 import os
 import sys
-import zlib
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-from tiktok import legendas, postiz, render, voz
+from tiktok import postiz, render, voz
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(RAIZ, "config.json"), encoding="utf-8"))
@@ -32,22 +31,26 @@ def _texto_post(v):
     return f"{v['legenda']}\n\n{' '.join('#' + h.lstrip('#') for h in v['hashtags'])}"
 
 
-def produzir(dia):
+def produzir(dia, so=None):
     caminho, videos = _roteiro(dia)
     pasta = os.path.join(RAIZ, "saida", dia)
     os.makedirs(pasta, exist_ok=True)
-    paletas = list(CFG["paletas"])
-    for i, v in enumerate(videos):
+    for v in videos:
+        if so and v["id"] != so:
+            continue
         base = os.path.join(pasta, v["id"])
-        mp3, ass, mp4 = base + ".mp3", base + ".ass", base + ".mp4"
-        palavras = voz.narrar(v["narracao"], mp3, CFG["voz"])
-        legendas.gerar_ass(palavras, ass, CFG["legenda"], CFG["video"]["largura"], CFG["video"]["altura"])
-        paleta = v.get("paleta") or paletas[(zlib.crc32(dia.encode()) + i) % len(paletas)]
-        dur = render.renderar(mp3, ass, mp4, CFG, paleta, semente=zlib.crc32(v["id"].encode()) % 9999,
-                              pasta_clipes=os.path.join(RAIZ, "assets", "clipes"))
+        mp3, mp4 = base + ".mp3", base + ".mp4"
+        texto = " ".join(c["fala"] for c in v["cenas"])
+        palavras = voz.narrar(texto, mp3, CFG["voz"])
+        dur = render.duracao(mp3) + 0.9
+        dados = render.linha_do_tempo(v, palavras, dur)
+        _salvar(base + ".json", dados)
+        render.filmar(base + ".json", base + ".mudo.mp4", CFG["video"]["fps"])
+        render.montar(base + ".mudo.mp4", mp3, mp4, CFG, dur)
+        os.remove(base + ".mudo.mp4")
         v["arquivo"] = os.path.relpath(mp4, RAIZ)
         v["duracao"] = round(dur, 1)
-        print(f"OK {v['id']}  {dur:.1f}s  {len(palavras)} palavras  -> {v['arquivo']}")
+        print(f"OK {v['id']}  {dur:.1f}s  {len(v['cenas'])} cenas  -> {v['arquivo']}")
     _salvar(caminho, videos)
 
 
@@ -80,6 +83,6 @@ if __name__ == "__main__":
     if len(sys.argv) < 3 or sys.argv[1] not in ("produzir", "agendar"):
         sys.exit(__doc__)
     if sys.argv[1] == "produzir":
-        produzir(sys.argv[2])
+        produzir(sys.argv[2], so=sys.argv[3] if len(sys.argv) > 3 else None)
     else:
         agendar(sys.argv[2], teste="--teste" in sys.argv)

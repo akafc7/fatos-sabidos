@@ -1,9 +1,344 @@
 [
   {
     "id": "2026-12-08-01",
-    "titulo": "A regra dos 2 dias que mudou minha disciplina",
-    "narracao": "Você não precisa de motivação. Precisa de uma regra. A regra dos dois dias: você pode falhar um dia. Nunca dois seguidos. Faltou no treino hoje? Amanhã você vai, nem que seja por dez minutos. Um dia ruim é um acidente. Dois dias seguidos é o começo de um novo hábito, só que o hábito errado. Salva esse vídeo e começa hoje.",
-    "legenda": "A regra dos 2 dias: pode falhar um dia. Nunca dois seguidos. 🔥 Salva pra lembrar amanhã.",
+    "titulo": "Nunca dois dias seguidos",
+    "selo": "DISCIPLINA",
+    "cenas": [
+      {
+        "fala": "Levanta!",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "banner",
+            "t": "LEVANTA!",
+            "x": 540,
+            "y": 800,
+            "fs": 110,
+            "zoom": true
+          }
+        ]
+      },
+      {
+        "fala": "Você prometeu que hoje ia ser diferente.",
+        "topo": "VOCÊ PROMETEU",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "calendario",
+            "t": "HOJE",
+            "x": 720,
+            "y": 900,
+            "fs": 46,
+            "fica": true
+          }
+        ]
+      },
+      {
+        "fala": "E falhou. De novo.",
+        "topo": "E FALHOU. DE NOVO.",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.3
+        },
+        "itens": [
+          {
+            "tipo": "calendario",
+            "t": "HOJE",
+            "x": 720,
+            "y": 900,
+            "fs": 46,
+            "apos": 0
+          },
+          {
+            "tipo": "xis",
+            "x": 720,
+            "y": 900,
+            "apos": 0.15
+          }
+        ]
+      },
+      {
+        "fala": "Agora a sua cabeça tá dizendo que você não presta.",
+        "topo": "A VOZ NA SUA CABEÇA",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.3
+        },
+        "itens": [
+          {
+            "tipo": "balao",
+            "t": "VOCÊ NÃO PRESTA",
+            "x": 520,
+            "y": 860,
+            "tracejado": true
+          },
+          {
+            "tipo": "balao",
+            "t": "DESISTE",
+            "x": 700,
+            "y": 950,
+            "tracejado": true
+          },
+          {
+            "tipo": "balao",
+            "t": "NUNCA MUDA",
+            "x": 560,
+            "y": 1040,
+            "tracejado": true
+          }
+        ]
+      },
+      {
+        "fala": "Escuta: um dia ruim não te define.",
+        "topo": "UM DIA RUIM NÃO TE DEFINE",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.6
+        },
+        "itens": [
+          {
+            "tipo": "calendario",
+            "t": "1",
+            "x": 720,
+            "y": 900,
+            "fs": 80
+          },
+          {
+            "tipo": "texto",
+            "t": "DIA RUIM",
+            "x": 720,
+            "y": 1040
+          }
+        ]
+      },
+      {
+        "fala": "O que te define é o dia seguinte.",
+        "topo": "O DIA SEGUINTE",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "seta",
+            "x": 480,
+            "y": 900
+          },
+          {
+            "tipo": "calendario",
+            "t": "AMANHÃ",
+            "x": 740,
+            "y": 900,
+            "fs": 30
+          }
+        ]
+      },
+      {
+        "fala": "Então grava essa regra:",
+        "topo": "GRAVA ESSA REGRA",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": []
+      },
+      {
+        "fala": "nunca dois dias seguidos.",
+        "topo": "GRAVA ESSA REGRA",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "banner",
+            "t": "NUNCA 2 SEGUIDOS",
+            "x": 580,
+            "y": 850,
+            "fs": 62
+          }
+        ]
+      },
+      {
+        "fala": "Faltou no treino hoje? Amanhã você vai.",
+        "topo": "FALTOU HOJE?",
+        "heroi": {
+          "x": 200,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "lista",
+            "x": 640,
+            "y": 800,
+            "w": 560,
+            "linhas": [
+              {
+                "t": "TREINO DE HOJE",
+                "sub": "FALTOU",
+                "ok": false
+              },
+              {
+                "t": "TREINO DE AMANHÃ",
+                "sub": "SEM NEGOCIAR"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "Nem que seja por dez minutos.",
+        "topo": "NEM QUE SEJA 10 MINUTOS",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "relogio",
+            "x": 700,
+            "y": 900,
+            "vel": 5
+          },
+          {
+            "tipo": "texto",
+            "t": "10 MIN",
+            "x": 700,
+            "y": 1020
+          }
+        ]
+      },
+      {
+        "fala": "Um dia é um acidente.",
+        "topo": "UM DIA É ACIDENTE",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "calendario",
+            "t": "1",
+            "x": 700,
+            "y": 900,
+            "fs": 80
+          }
+        ]
+      },
+      {
+        "fala": "Dois dias é o começo de um novo hábito. O hábito errado.",
+        "topo": "DOIS DIAS VIRAM HÁBITO",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 0.7
+        },
+        "itens": [
+          {
+            "tipo": "calendario",
+            "t": "1",
+            "x": 600,
+            "y": 900,
+            "fs": 80,
+            "apos": 0
+          },
+          {
+            "tipo": "calendario",
+            "t": "2",
+            "x": 800,
+            "y": 900,
+            "fs": 80,
+            "apos": 0.1
+          },
+          {
+            "tipo": "texto",
+            "t": "O HÁBITO ERRADO",
+            "x": 700,
+            "y": 1050,
+            "apos": 0.6
+          }
+        ]
+      },
+      {
+        "fala": "Quem vence não é quem nunca cai.",
+        "topo": "QUEM VENCE",
+        "heroi": {
+          "x": 240,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "pessoas",
+            "n": 3,
+            "x": 620,
+            "gap": 110,
+            "baloes": [
+              null,
+              "NUNCA CAI?",
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "É quem volta mais rápido.",
+        "topo": "É QUEM VOLTA MAIS RÁPIDO",
+        "heroi": {
+          "x": 740,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "trofeu",
+            "x": 880,
+            "apos": 0.4
+          }
+        ]
+      },
+      {
+        "fala": "Então volta.",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "ENTÃO VOLTA",
+            "fs": 96
+          }
+        ]
+      },
+      {
+        "fala": "Hoje.",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "HOJE",
+            "fs": 190,
+            "zoom": true
+          }
+        ]
+      }
+    ],
+    "legenda": "Um dia ruim é acidente. Dois seguidos viram hábito. 🖤 Salva pra quando você cair.",
     "hashtags": [
       "disciplina",
       "mentalidade",
@@ -13,13 +348,291 @@
       "desenvolvimentopessoal"
     ],
     "arquivo": "saida/2026-12-08/2026-12-08-01.mp4",
-    "duracao": 26.6
+    "duracao": 43.0
   },
   {
     "id": "2026-12-08-02",
-    "titulo": "Ninguém te conta isso sobre recomeçar",
-    "narracao": "Ninguém te conta isso sobre recomeçar. Você não está voltando do zero. Você está voltando da experiência. Tudo que deu errado te ensinou o que não fazer. Quem nunca caiu ainda não sabe o que você já sabe. Então para de se chamar de atrasado. Você não está atrasado. Você está no seu próprio tempo. Manda esse vídeo pra alguém que precisa ouvir isso hoje.",
-    "legenda": "Você não recomeça do zero. Recomeça da experiência. 💭 Manda pra quem precisa ouvir.",
+    "titulo": "Você não recomeça do zero",
+    "selo": "MENTALIDADE",
+    "cidade": true,
+    "cenas": [
+      {
+        "fala": "Para de se chamar de atrasado.",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 0.6
+        },
+        "itens": [
+          {
+            "tipo": "banner",
+            "t": "ATRASADO?",
+            "x": 560,
+            "y": 800,
+            "fs": 96,
+            "zoom": true
+          }
+        ]
+      },
+      {
+        "fala": "Você olha pro lado e todo mundo parece estar na frente.",
+        "topo": "TODO MUNDO NA FRENTE",
+        "heroi": {
+          "x": 200,
+          "pose": "pe",
+          "brilho": 0.6
+        },
+        "itens": [
+          {
+            "tipo": "pessoas",
+            "n": 3,
+            "x": 600,
+            "gap": 120,
+            "coroa": true
+          }
+        ]
+      },
+      {
+        "fala": "Carro novo. Casa nova. Vida resolvida.",
+        "topo": "A VIDA DOS OUTROS",
+        "heroi": {
+          "x": 200,
+          "pose": "pe",
+          "brilho": 0.6
+        },
+        "itens": [
+          {
+            "tipo": "celular",
+            "x": 700,
+            "y": 790
+          }
+        ]
+      },
+      {
+        "fala": "E você aí, começando de novo.",
+        "topo": "COMEÇANDO DE NOVO",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 0.6
+        },
+        "itens": [
+          {
+            "tipo": "calendario",
+            "t": "DIA 1",
+            "x": 720,
+            "y": 900,
+            "fs": 40
+          }
+        ]
+      },
+      {
+        "fala": "Mas presta atenção.",
+        "topo": "PRESTA ATENÇÃO",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 0.8
+        },
+        "itens": []
+      },
+      {
+        "fala": "Você não está voltando do zero.",
+        "topo": "NÃO É DO ZERO",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "grafico",
+            "x": 560,
+            "y": 1000,
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                60,
+                -4
+              ],
+              [
+                120,
+                -2
+              ],
+              [
+                180,
+                -6
+              ],
+              [
+                230,
+                -3
+              ]
+            ]
+          },
+          {
+            "tipo": "xis",
+            "x": 680,
+            "y": 900,
+            "apos": 0.5
+          }
+        ]
+      },
+      {
+        "fala": "Você está voltando da experiência.",
+        "topo": "É DA EXPERIÊNCIA",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "bateria",
+            "x": 700,
+            "y": 900,
+            "dur": 1.4
+          }
+        ]
+      },
+      {
+        "fala": "Cada erro te mostrou um caminho que não funciona.",
+        "topo": "CADA ERRO ENSINOU",
+        "heroi": {
+          "x": 200,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "lista",
+            "x": 650,
+            "y": 770,
+            "w": 540,
+            "linhas": [
+              {
+                "t": "ERRO UM",
+                "sub": "APRENDIDO"
+              },
+              {
+                "t": "ERRO DOIS",
+                "sub": "APRENDIDO"
+              },
+              {
+                "t": "ERRO TRÊS",
+                "sub": "APRENDIDO"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "Quem nunca caiu ainda não sabe o que você já sabe.",
+        "topo": "VOCÊ JÁ SABE",
+        "heroi": {
+          "x": 240,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "pessoas",
+            "n": 2,
+            "x": 640,
+            "gap": 130,
+            "op": 0.5,
+            "baloes": [
+              "? ? ?",
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "Eles vão tropeçar onde você já aprendeu a pular.",
+        "topo": "ONDE VOCÊ JÁ APRENDEU",
+        "heroi": {
+          "x": 560,
+          "pose": "pe",
+          "brilho": 1,
+          "pulo": true
+        },
+        "itens": [
+          {
+            "tipo": "muro",
+            "x": 800,
+            "cols": 2,
+            "lin": 3
+          }
+        ]
+      },
+      {
+        "fala": "Não existe atrasado.",
+        "topo": "NÃO EXISTE ATRASADO",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "relogio",
+            "x": 700,
+            "y": 900,
+            "vel": 6
+          },
+          {
+            "tipo": "xis",
+            "x": 700,
+            "y": 900,
+            "apos": 0.45
+          }
+        ]
+      },
+      {
+        "fala": "Existe o seu tempo.",
+        "topo": "EXISTE O SEU TEMPO",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "relogio",
+            "x": 700,
+            "y": 900,
+            "vel": 1
+          }
+        ]
+      },
+      {
+        "fala": "E ele começa",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "SEU TEMPO COMEÇA",
+            "fs": 76
+          }
+        ]
+      },
+      {
+        "fala": "agora.",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "AGORA",
+            "fs": 180,
+            "zoom": true
+          }
+        ]
+      }
+    ],
+    "legenda": "Você não recomeça do zero. Recomeça da experiência. 🖤 Manda pra quem precisa ouvir.",
     "hashtags": [
       "recomecar",
       "mentalidade",
@@ -29,13 +642,262 @@
       "crescimentopessoal"
     ],
     "arquivo": "saida/2026-12-08/2026-12-08-02.mp4",
-    "duracao": 26.4
+    "duracao": 38.8
   },
   {
     "id": "2026-12-08-03",
-    "titulo": "5 minutos antes de dormir que mudam o seu amanhã",
-    "narracao": "Faça isso cinco minutos antes de dormir e o seu amanhã muda. Um: escreva as três tarefas mais importantes de amanhã. Dois: deixe a primeira já preparada. A roupa do treino, o arquivo aberto, o livro na mesa. Três: celular longe da cama. Quem decide o dia na noite anterior acorda executando, enquanto os outros ainda estão escolhendo. Comenta EU VOU se você vai testar hoje.",
-    "legenda": "3 passos de 5 minutos antes de dormir. Comenta EU VOU se vai testar hoje. 🌙",
+    "titulo": "Decida o dia na noite anterior",
+    "selo": "ROTINA",
+    "cenas": [
+      {
+        "fala": "Seu dia não começa de manhã.",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "banner",
+            "t": "ACORDA!",
+            "x": 560,
+            "y": 790,
+            "fs": 104,
+            "zoom": true
+          }
+        ]
+      },
+      {
+        "fala": "Começa na noite anterior.",
+        "topo": "COMEÇA NA NOITE ANTERIOR",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "lua",
+            "x": 520,
+            "y": 820
+          }
+        ]
+      },
+      {
+        "fala": "Toda manhã você acorda perdido,",
+        "topo": "TODA MANHÃ",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "despertador",
+            "x": 700,
+            "y": 900
+          },
+          {
+            "tipo": "texto",
+            "t": "? ? ?",
+            "x": 300,
+            "y": 880,
+            "fs": 34
+          }
+        ]
+      },
+      {
+        "fala": "pega o celular,",
+        "topo": "PEGA O CELULAR",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "celular",
+            "x": 700,
+            "y": 790
+          }
+        ]
+      },
+      {
+        "fala": "e deixa os outros decidirem o seu dia.",
+        "topo": "OS OUTROS DECIDEM",
+        "heroi": {
+          "x": 240,
+          "pose": "sentado",
+          "brilho": 0.3
+        },
+        "itens": [
+          {
+            "tipo": "pessoas",
+            "n": 3,
+            "x": 600,
+            "gap": 110,
+            "baloes": [
+              "FAZ ISSO",
+              "URGENTE",
+              "AGORA"
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "Hoje à noite, faz diferente.",
+        "topo": "HOJE À NOITE",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "lua",
+            "x": 520,
+            "y": 820
+          }
+        ]
+      },
+      {
+        "fala": "Escreve as três tarefas mais importantes de amanhã.",
+        "topo": "TRÊS TAREFAS",
+        "heroi": {
+          "x": 200,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "lista",
+            "x": 650,
+            "y": 770,
+            "w": 540,
+            "linhas": [
+              {
+                "t": "TAREFA UM",
+                "sub": "A MAIS DIFÍCIL"
+              },
+              {
+                "t": "TAREFA DOIS"
+              },
+              {
+                "t": "TAREFA TRÊS"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "Deixa a primeira já preparada.",
+        "topo": "DEIXA PRONTO",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "lista",
+            "x": 680,
+            "y": 850,
+            "w": 480,
+            "linhas": [
+              {
+                "t": "TUDO PRONTO",
+                "sub": "É SÓ COMEÇAR"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "E bota o celular longe da cama.",
+        "topo": "CELULAR LONGE",
+        "heroi": {
+          "x": 200,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "seta",
+            "x": 340,
+            "y": 960,
+            "c": 260
+          },
+          {
+            "tipo": "celular",
+            "x": 860,
+            "y": 830
+          }
+        ]
+      },
+      {
+        "fala": "Quem decide o dia na véspera acorda executando.",
+        "topo": "ACORDA EXECUTANDO",
+        "heroi": {
+          "x": 620,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "grafico",
+            "x": 760,
+            "y": 1080
+          }
+        ]
+      },
+      {
+        "fala": "Enquanto os outros ainda estão escolhendo.",
+        "topo": "OS OUTROS AINDA ESCOLHEM",
+        "heroi": {
+          "x": 760,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "pessoas",
+            "n": 3,
+            "x": 140,
+            "gap": 100,
+            "op": 0.5,
+            "baloes": [
+              null,
+              "? ? ?",
+              null
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "Cinco minutos hoje.",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "5 MINUTOS HOJE",
+            "fs": 84
+          }
+        ]
+      },
+      {
+        "fala": "Um dia inteiro amanhã.",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "AMANHÃ",
+            "fs": 160,
+            "zoom": true
+          }
+        ]
+      }
+    ],
+    "legenda": "Seu dia começa na noite anterior. 3 tarefas, tudo pronto, celular longe. 🖤 Salva e testa hoje.",
     "hashtags": [
       "produtividade",
       "rotina",
@@ -45,6 +907,6 @@
       "foco"
     ],
     "arquivo": "saida/2026-12-08/2026-12-08-03.mp4",
-    "duracao": 27.4
+    "duracao": 33.5
   }
 ]

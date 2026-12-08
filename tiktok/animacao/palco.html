@@ -1,0 +1,129 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;font-weight:500;src:url(../../assets/fontes/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(../../assets/fontes/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:M;font-weight:800;src:url(../../assets/fontes/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:M;font-weight:900;src:url(../../assets/fontes/montserrat-latin-900-normal.woff2)}
+html,body{margin:0;background:#000;overflow:hidden}
+svg{display:block;font-family:M,sans-serif}
+</style></head>
+<body><svg id="palco" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+// Palco preto e branco. Tudo é função do tempo t (s): window.desenhar(t) redesenha o quadro inteiro.
+const W=1080,H=1920,GY=1175,BR='#f2f2f2';
+let D=null;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const lerp=(a,b,p)=>a+(b-a)*p;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function rnd(seed){let s=seed*9301+49297;return()=>{s=(s*9301+49297)%233280;return s/233280}}
+const larg=(txt,fs,esp=0)=>String(txt).length*(fs*0.66+esp);
+function T(txt,x,y,fs,{w=800,cor=BR,esp=0,anc='middle',op=1,brilho=false}={}){
+  return `<text x="${x}" y="${y}" font-size="${fs}" font-weight="${w}" fill="${cor}" letter-spacing="${esp}" text-anchor="${anc}" opacity="${op}" ${brilho?'filter="url(#brilho)"':''}>${esc(txt)}</text>`}
+const LN=`fill="none" stroke="${BR}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"`;
+const CX=`fill="#050505" stroke="${BR}" stroke-width="3.5" stroke-linejoin="round"`;
+
+function figura(x,{cheia=false,cinza=1,op=1,coroa=false,s=1,sentado=false,t=0,fase=0,pulo=0}={}){
+  const b=Math.sin(t*2.2+fase)*1.6, bw=72*s,bh=112*s,r=26*s, by=GY-(sentado?48*s:0)-pulo;
+  const top=by-bh+b, hy=top-r-9*s, g=Math.round(lerp(120,242,cinza)), cor=`rgb(${g},${g},${g})`;
+  const st=cheia?`fill="${cor}" ${cinza>0.8?'filter="url(#brilho)"':''}`:CX;
+  let o=`<g opacity="${op}">`;
+  if(sentado) o+=`<path d="M${x-52},${by} H${x+52} M${x-44},${by} V${GY} M${x+44},${by} V${GY} M${x-50},${by-118} V${by}" ${LN} opacity=".75"/>`;
+  o+=`<path d="M${x-bw/2},${by} V${top+bw/2} a${bw/2},${bw/2} 0 0 1 ${bw},0 V${by} z" ${st}/><circle cx="${x}" cy="${hy}" r="${r}" ${st}/>`;
+  if(coroa){const cy=hy-r-8;o+=`<path d="M${x-24},${cy} l0,-26 l12,12 l12,-18 l12,18 l12,-12 l0,26 z" ${LN}/>`}
+  return o+'</g>'}
+
+const ITENS={
+  pessoas(i,p,tl){const n=i.n||3,gap=i.gap||92,s=i.s||1;let o='';
+    for(let k=0;k<n;k++){const pk=ease((tl-k*0.18)/0.35),x=i.x+k*gap+(1-pk)*60;
+      o+=figura(x,{op:pk*(i.op||1),s,t:tl,fase:k*1.7,coroa:i.coroa&&k===n-1});
+      const bl=(i.baloes||[])[k];if(bl)o+=balao(bl,x+10,GY-250*s-(k%2)*46,cl((tl-0.35-k*0.3)/0.25),tl+k)}
+    return o},
+  balao(i,p,tl){return balao(i.t,i.x,i.y,p,tl,i.tracejado)},
+  banner(i,p,tl){const fs=i.fs||78,w=larg(i.t,fs)+90,h=fs*1.7,rot=i.rot??-6;
+    const sc=i.zoom?lerp(2.6,1,ease(tl/0.45)):lerp(0.5,1,back(tl/0.35));let o='';
+    if(tl<0.7){const q=cl(tl/0.7),R=rnd(7);for(let k=0;k<14;k++){const a=k/14*6.283,r1=w*0.55+60*q,r2=r1+30*(1-q)+R()*30;
+      o+=`<line x1="${i.x+Math.cos(a)*r1}" y1="${i.y+Math.sin(a)*r1*.55}" x2="${i.x+Math.cos(a)*r2}" y2="${i.y+Math.sin(a)*r2*.55}" stroke="${BR}" stroke-width="2" opacity="${(1-q)*.8}"/>`}}
+    return o+`<g transform="translate(${i.x},${i.y}) rotate(${rot}) scale(${sc})" opacity="${cl(tl/0.12)}"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="10" fill="#161616" stroke="${BR}" stroke-width="5" filter="url(#brilho)"/>${T(i.t,0,fs*0.36,fs,{w:900,brilho:true})}</g>`},
+  lista(i,p,tl,dur){const L=i.linhas,w=i.w||600,h=86,passo=Math.min(0.9,Math.max(0.35,(dur-0.5)/L.length));let o='';
+    L.forEach((l,k)=>{const q=ease((tl-k*passo)/0.3),y=i.y+k*(h+14),x=i.x-w/2+(1-q)*40,ok=l.ok!==false;
+      o+=`<g opacity="${q}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" ${CX}/><rect x="${x+22}" y="${y+25}" width="36" height="36" rx="6" ${LN} stroke-width="2.5"/><path d="M${x+30},${y+47} l6,-8 l6,6 l8,-10" ${LN} stroke-width="2.5"/>`+
+        T(l.t,x+78,y+(l.sub?42:53),27,{anc:'start',w:800,esp:1.5})+(l.sub?T(l.sub,x+78,y+67,16,{anc:'start',w:500,esp:3,cor:'#aaa'}):'')+
+        `<rect x="${x+w-62}" y="${y+24}" width="38" height="38" rx="6" ${LN}/>`+
+        (ok?`<path d="M${x+w-54},${y+43} l9,10 l16,-20" ${LN} stroke-width="4.5" stroke-dasharray="44" stroke-dashoffset="${44*(1-cl((tl-k*passo-0.3)/0.25))}"/>`:'')+'</g>'});
+    return o},
+  calendario(i,p,tl){const s=lerp(0.6,1,back(p)),troca=i.depois&&tl>(i.em||1.2),txt=troca?i.depois:i.t,fl=troca?cl((tl-(i.em||1.2))/0.2):1;
+    return `<g transform="translate(${i.x},${i.y}) scale(${s*lerp(1.15,1,fl)})" opacity="${cl(p*2)}"><rect x="-82" y="-82" width="164" height="164" rx="14" fill="#0a0a0a" stroke="${BR}" stroke-width="4" filter="url(#brilho)"/><rect x="-82" y="-82" width="164" height="36" rx="14" fill="${BR}"/><rect x="-82" y="-62" width="164" height="16" fill="${BR}"/><path d="M-44,-96 v24 M44,-96 v24" ${LN} stroke-width="6"/>${T(txt,0,44,i.fs||60,{w:900})}</g>`},
+  relogio(i,p,tl){const r=i.r||62,a=tl*(i.vel||2.4),b=a/12;let o=`<g transform="translate(${i.x},${i.y}) scale(${lerp(0.6,1,back(p))})" opacity="${cl(p*2)}"><circle r="${r}" ${CX}/>`;
+    for(let k=0;k<12;k++){const t=k/12*6.283;o+=`<line x1="${Math.sin(t)*(r-10)}" y1="${-Math.cos(t)*(r-10)}" x2="${Math.sin(t)*(r-4)}" y2="${-Math.cos(t)*(r-4)}" stroke="#999" stroke-width="2"/>`}
+    return o+`<line x2="${Math.sin(a)*(r-18)}" y2="${-Math.cos(a)*(r-18)}" ${LN}/><line x2="${Math.sin(b)*(r-34)}" y2="${-Math.cos(b)*(r-34)}" ${LN} stroke-width="5"/></g>`},
+  despertador(i,p,tl){const tr=Math.sin(tl*40)*4*(tl%1.2<0.6?1:0);
+    return `<g transform="translate(${tr},0)">${ITENS.relogio({...i,r:54,vel:1},p,tl)}<path d="M${i.x-52},${i.y-58} a26,26 0 0 1 36,-22 M${i.x+52},${i.y-58} a26,26 0 0 0 -36,-22 M${i.x-34},${i.y+46} l-12,18 M${i.x+34},${i.y+46} l12,18" ${LN} opacity="${cl(p*2)}"/></g>`},
+  porta(i,p,tl){const a=i.abre?cl((tl-0.5)/0.6):0;
+    return `<g opacity="${p}"><rect x="${i.x-52}" y="${GY-190}" width="104" height="190" ${CX} fill="${a?'#2a2a2a':'#050505'}"/><rect x="${i.x-40}" y="${GY-178}" width="${80*(1-a*.8)}" height="166" ${LN} stroke-width="2" opacity=".6"/><circle cx="${i.x+26-a*56}" cy="${GY-90}" r="5" fill="${BR}"/></g>`},
+  celular(i,p,tl){const y=i.y;let o=`<g opacity="${p}" transform="translate(0,${(1-ease(p))*30})"><rect x="${i.x-90}" y="${y}" width="180" height="310" rx="22" ${CX} filter="url(#brilho)"/><rect x="${i.x-26}" y="${y+12}" width="52" height="7" rx="3" fill="#888"/>`;
+    for(let k=0;k<3;k++){const q=cl((tl-0.3-k*0.35)/0.25),yy=y+44+k*84;o+=`<g opacity="${q}"><rect x="${i.x-72}" y="${yy}" width="144" height="68" rx="9" ${LN} stroke-width="2"/><circle cx="${i.x-52}" cy="${yy+20}" r="7" fill="#aaa"/><path d="M${i.x-36},${yy+20} h70 M${i.x-58},${yy+44} h60" stroke="#888" stroke-width="5" stroke-linecap="round"/></g>`}
+    return o+'</g>'},
+  grafico(i,p,tl){const pts=i.pts||[[0,0],[40,-30],[80,-18],[120,-70],[165,-55],[215,-130]],w=230,h=150;
+    let d='',len=0;pts.forEach((q,k)=>{d+=(k?'L':'M')+(i.x+q[0])+','+(i.y+q[1]);if(k)len+=Math.hypot(q[0]-pts[k-1][0],q[1]-pts[k-1][1])});
+    const q=cl((tl-0.2)/Math.max(0.6,i.dur||1.2)),u=pts[pts.length-1];
+    return `<g opacity="${p}"><path d="M${i.x},${i.y-h} V${i.y} H${i.x+w}" stroke="#777" stroke-width="2.5" fill="none"/><path d="${d}" ${LN} stroke-width="5" stroke-dasharray="${len}" stroke-dashoffset="${len*(1-q)}" filter="url(#brilho)"/>${q>=1?`<circle cx="${i.x+u[0]}" cy="${i.y+u[1]}" r="8" fill="${BR}" filter="url(#brilho)"/>`:''}</g>`},
+  trofeu(i,p){const s=lerp(0.4,1,back(p));return `<g transform="translate(${i.x},${GY}) scale(${s})" opacity="${cl(p*2)}" filter="url(#brilho)"><path d="M-34,-120 h68 v34 a34,34 0 0 1 -68,0 z" fill="${BR}"/><path d="M-34,-108 h-20 v14 a22,22 0 0 0 22,22 M34,-108 h20 v14 a22,22 0 0 1 -22,22" ${LN}/><rect x="-7" y="-54" width="14" height="30" fill="${BR}"/><rect x="-32" y="-24" width="64" height="24" rx="4" fill="${BR}"/></g>`},
+  lua(i,p,tl){let o=`<g opacity="${p}"><path d="M${i.x},${i.y-34} a34,34 0 1 0 30,50 a28,28 0 0 1 -30,-50 z" fill="${BR}" filter="url(#brilho)"/>`;const R=rnd(3);
+    for(let k=0;k<7;k++)o+=`<circle cx="${i.x+70+R()*380}" cy="${i.y-30+R()*90}" r="${2+R()*2}" fill="${BR}" opacity="${.3+.5*Math.abs(Math.sin(tl*1.5+k))}"/>`;return o+'</g>'},
+  zzz(i,p,tl){let o='';for(let k=0;k<3;k++){const q=((tl*0.5+k/3)%1);o+=T('Z',i.x+k*16+q*20,i.y-q*70-k*10,20+k*6,{op:p*(1-q),w:800})}return o},
+  bateria(i,p,tl){const n=i.n||4,nivel=Math.min(n,Math.floor(cl(tl/(i.dur||1.6))*(n+0.99)));let o=`<g opacity="${p}"><rect x="${i.x-38}" y="${i.y-70}" width="76" height="140" rx="10" ${CX}/><rect x="${i.x-14}" y="${i.y-84}" width="28" height="14" rx="3" fill="${BR}"/>`;
+    for(let k=0;k<nivel;k++)o+=`<rect x="${i.x-26}" y="${i.y+40-k*31}" width="52" height="22" rx="4" fill="${BR}" ${k===nivel-1?'filter="url(#brilho)"':''}/>`;return o+'</g>'},
+  moedas(i,p,tl){const n=i.n||5;let o='';for(let k=0;k<n;k++){const q=back((tl-k*0.14)/0.25);o+=`<ellipse cx="${i.x}" cy="${GY-12-k*17-(1-q)*60}" rx="34" ry="11" ${CX} opacity="${cl((tl-k*0.14)/0.1)}"/>`}return o},
+  muro(i,p,tl){let o='';const c=i.cols||3,l=i.lin||5;for(let r=0;r<l;r++)for(let k=0;k<c;k++){const q=ease((tl-r*0.12)/0.25);o+=`<rect x="${i.x-c*23+k*46+(r%2?-12:0)}" y="${GY-(r+1)*26-(1-q)*40}" width="46" height="26" ${CX} stroke-width="2.5" opacity="${q}"/>`}return o},
+  texto(i,p){return T(i.t,i.x,i.y,i.fs||24,{w:i.w||700,esp:i.esp??5,op:p*(i.op||1),cor:i.cor||BR})},
+  grande(i,p,tl){const fs=i.fs||120,s=lerp(i.zoom?1.5:0.85,1,ease(tl/0.5));return `<g transform="translate(540,${i.y||1010}) scale(${s})" opacity="${cl(tl/0.2)}">${T(i.t,0,0,fs,{w:900,brilho:true,cor:i.cor||BR})}</g>`},
+  seta(i,p,tl){const dx=Math.sin(tl*5)*8;return `<path d="M${i.x+dx},${i.y} h${i.c||90} m-22,-18 l22,18 l-22,18" ${LN} stroke-width="5" opacity="${p}"/>`},
+  xis(i,p){const s=lerp(2,1,ease(p));return `<g transform="translate(${i.x},${i.y}) scale(${s})" opacity="${p}"><path d="M-62,-62 L62,62 M62,-62 L-62,62" ${LN} stroke-width="13" filter="url(#brilho)"/></g>`},
+};
+function balao(txt,x,y,p,tl,trac){const fs=22,w=larg(txt,fs,2.5)+44,h=50,s=lerp(0.4,1,back(p)),f=Math.sin(tl*3)*2;
+  return `<g transform="translate(${x},${y+f}) scale(${s})" opacity="${cl(p*2)}"><path d="M${-w/2+10},${-h/2} h${w-20} a10,10 0 0 1 10,10 v${h-20} a10,10 0 0 1 -10,10 h${-w/2+4} l-18,16 l4,-16 h${-w/2+24} a10,10 0 0 1 -10,-10 v${-(h-20)} a10,10 0 0 1 10,-10 z" ${CX} stroke-width="3" ${trac?'stroke-dasharray="7 6"':''}/>${T(txt,0,8,fs,{w:800,esp:2.5})}</g>`}
+
+function fundo(t){
+  const sx=540+Math.sin(t*0.25)*50,R=rnd(11);
+  let o=`<defs><radialGradient id="luz" gradientUnits="userSpaceOnUse" cx="${sx}" cy="1000" r="640"><stop offset="0" stop-color="#2b2b2b"/><stop offset=".55" stop-color="#101010"/><stop offset="1" stop-color="#000"/></radialGradient>
+  <linearGradient id="chao" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff" stop-opacity=".55"/><stop offset=".88" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="some" x1="0" x2="0" y1="0" y2="1"><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset=".62" stop-color="#fff"/><stop offset=".8" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="mpts"><rect width="${W}" height="${H}" fill="url(#some)"/></mask>
+  <pattern id="pts" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.6" fill="#fff"/></pattern>
+  <filter id="brilho" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9" result="b"/><feColorMatrix in="b" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .75 0" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="${W}" height="${H}" fill="#000"/><rect width="${W}" height="${H}" fill="url(#luz)"/>`;
+  if(D.cidade){o+=`<rect width="${W}" height="${H}" fill="url(#pts)" opacity=".13" mask="url(#mpts)"/>`;
+    let x=-20;while(x<W){const w=70+R()*90,h=50+R()*150;o+=`<rect x="${x}" y="${GY-h}" width="${w}" height="${h}" fill="#141414"/>`;x+=w+R()*30}}
+  const P=rnd(5);for(let k=0;k<16;k++){const px=P()*W,py=700+((P()*600-t*(8+P()*14))%600+600)%600;o+=`<circle cx="${px}" cy="${py}" r="${1+P()*1.6}" fill="#fff" opacity="${.06+P()*.1}"/>`}
+  return o}
+
+function heroi(t,k){
+  const c=D.cenas[k],a=k>0?D.cenas[k-1].heroi:null,h=c.heroi,tl=t-c.ini;
+  if(!h){return a&&tl<0.2?figura(a.x,{cheia:true,cinza:a.brilho??1,sentado:a.pose==='sentado',op:1-tl/0.2,t}):''}
+  if(!a)return figura(h.x,{cheia:true,cinza:h.brilho??1,sentado:h.pose==='sentado',op:cl(tl/0.25),t});
+  const anda=Math.abs(h.x-a.x)>4,durA=Math.min(0.9,Math.max(0.4,Math.abs(h.x-a.x)/500)),p=anda?ease(tl/durA):1;
+  const mudaPose=h.pose!==a.pose,pp=cl(tl/0.25),sent=(pp<0.5&&mudaPose?a.pose:h.pose)==='sentado';
+  const pulo=anda&&p<1?Math.abs(Math.sin(tl*16))*7:(h.pulo?Math.abs(Math.sin(tl*7))*18*Math.max(0,1-tl/1.4):0);
+  return figura(lerp(a.x,h.x,p),{cheia:true,cinza:lerp(a.brilho??1,h.brilho??1,cl(tl/0.4)),sentado:sent,t,pulo})}
+
+function desenhar(t){
+  t=cl(t,0,D.dur-0.001);let k=D.cenas.findIndex(c=>t<c.fim);if(k<0)k=D.cenas.length-1;
+  const c=D.cenas[k],tl=t-c.ini,dur=c.fim-c.ini,sai=cl((c.fim-t)/0.12),limpo=c.limpo;
+  let o=fundo(t);
+  if(!limpo)o+=`<rect x="0" y="${GY}" width="${W}" height="2.5" fill="url(#chao)"/>`;
+  const ant=k>0?D.cenas[k-1].topo:null;
+  if(c.topo)o+=T(c.topo,540,640,30,{w:500,esp:7.5,cor:'#e4e4e4',op:c.topo===ant?1:cl(tl/0.25)});
+  o+=heroi(t,k);
+  const its=c.itens||[],passo=Math.min(0.5,dur*0.55/Math.max(1,its.length));
+  its.forEach((it,n)=>{const ini=it.apos!=null?it.apos*dur:n*passo,l=tl-ini;if(l<0)return;
+    const p=ease(l/0.3);o+=`<g opacity="${it.fica?1:sai}">${ITENS[it.tipo](it,p,l,dur-ini)}</g>`});
+  if(D.selo){const w=larg(D.selo,15,3)+52;o+=`<g opacity=".5"><rect x="64" y="1492" width="${w}" height="34" rx="17" fill="none" stroke="#aaa" stroke-width="1.5"/><path d="M82,1502 l10,7 l-10,7 z" fill="#aaa"/>${T(D.selo,102,1515,15,{anc:'start',w:700,esp:3,cor:'#bbb'})}</g>`}
+  if(t<0.32){const G=rnd(Math.floor(t*30)+1);for(let n=0;n<16;n++){const g=40+G()*120;o+=`<rect x="${G()*W}" y="${500+G()*900}" width="${60+G()*380}" height="${24+G()*70}" fill="rgb(${g},${g},${g})" opacity="${(1-t/0.32)*.8}"/>`}}
+  const fim=cl((D.dur-t)/0.35);if(fim<1)o+=`<rect width="${W}" height="${H}" fill="#000" opacity="${1-fim}"/>`;
+  document.getElementById('palco').innerHTML=o}
+window.iniciar=async d=>{D=d;await document.fonts.load('900 40px M');await document.fonts.load('500 40px M');await document.fonts.load('800 40px M');await document.fonts.load('700 40px M');return true};
+window.desenhar=desenhar;
+</script></body></html>

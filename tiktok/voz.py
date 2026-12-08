@@ -32,6 +32,7 @@ def _marcar_pontuacao(texto, palavras):
         p["pausa"] = False
         if i < 0:
             continue
+        p["pos"] = i
         cursor = i + len(p["t"])
         p["pausa"] = cursor < len(texto) and texto[cursor] in PONTUACAO
     return palavras
