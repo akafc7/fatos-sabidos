@@ -9,7 +9,8 @@ Meta: 3 vídeos por dia, agendados via Postiz.
 3. Criar `roteiros/AAAA-MM-DD.json` (dia seguinte, fuso America/Sao_Paulo) com 3 roteiros no formato dos arquivos existentes.
 4. `.venv/bin/python tk.py produzir AAAA-MM-DD`
 5. `.venv/bin/python tk.py agendar AAAA-MM-DD`
-6. Marcar as ideias usadas em `ideias/banco.md`, acrescentar 3 ideias novas, fazer commit e push.
+6. Entrega (pedido do dono): enviar os `.mp4` do dia e um `legendas.txt` (título, horário sugerido, legenda e hashtags de cada vídeo) para o Google Drive dele, numa subpasta `AAAA-MM-DD` dentro da pasta "Desconforto Diário" (id `1TmaX3fuZhSYhOuYF9JeSDGXblxBiof55`), pelo conector do Google Drive. É assim que os vídeos chegam ao PC dele.
+7. Marcar as ideias usadas em `ideias/banco.md`, acrescentar 3 ideias novas, fazer commit e push.
 Se a narração ou o agendamento falhar, não inventar resultado: relatar o erro.
 
 ## Regras de roteiro
