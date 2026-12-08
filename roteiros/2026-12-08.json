@@ -347,7 +347,8 @@
       "desenvolvimentopessoal"
     ],
     "duracao": 33.8,
-    "arquivo": "saida/2026-12-08/2026-12-08-01.mp4"
+    "arquivo": "saida/2026-12-08/2026-12-08-01.mp4",
+    "musica": "thunder"
   },
   {
     "id": "2026-12-08-02",
@@ -640,7 +641,8 @@
       "crescimentopessoal"
     ],
     "duracao": 34.0,
-    "arquivo": "saida/2026-12-08/2026-12-08-02.mp4"
+    "arquivo": "saida/2026-12-08/2026-12-08-02.mp4",
+    "musica": "sparta"
   },
   {
     "id": "2026-12-08-03",
@@ -904,6 +906,7 @@
       "foco"
     ],
     "duracao": 30.4,
-    "arquivo": "saida/2026-12-08/2026-12-08-03.mp4"
+    "arquivo": "saida/2026-12-08/2026-12-08-03.mp4",
+    "musica": "head-bang"
   }
 ]

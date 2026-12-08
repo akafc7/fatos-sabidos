@@ -21,7 +21,8 @@
     "fps": 30
   },
   "musica": {
-    "volume": 0.2
+    "volume": 0.3,
+    "inicio": 10
   },
   "tiktok": {
     "privacidade": "PUBLIC_TO_EVERYONE",

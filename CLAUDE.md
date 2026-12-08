@@ -45,3 +45,4 @@ Novos objetos: acrescentar uma função em `ITENS` no arquivo `tiktok/animacao/p
 - `tiktok/animacao/palco.html` + `filmar.js` — motor da animação (Chromium via Playwright -> ffmpeg).
 - `config.json` — voz, horários, opções do TikTok.
 - `assets/logo/logo-perfil.png` — foto de perfil escolhida pelo dono (boneco + balão com exclamação); fonte em `assets/logo/logo2.html` (opção G).
+- `assets/musicas/*.mp3` — batidas trap/hip-hop sem copyright (Mixkit; ver `CREDITOS.md`). Cada roteiro escolhe uma com `"musica": "nome-do-arquivo"`; variar entre os vídeos do dia e não repetir a do dia anterior. O volume baixa sozinho sob a voz.

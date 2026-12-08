@@ -51,10 +51,12 @@ def produzir(dia, so=None):
         dados = render.linha_do_tempo(v, palavras, dur)
         _salvar(base + ".json", dados)
         render.filmar(base + ".json", base + ".mudo.mp4", CFG["video"]["fps"])
-        render.montar(base + ".mudo.mp4", mp3, mp4, CFG, dur, dados["impactos"])
+        musica = render.escolher_musica(v["id"], v.get("musica"))
+        render.montar(base + ".mudo.mp4", mp3, mp4, CFG, dur, dados["impactos"], musica)
         os.remove(base + ".mudo.mp4")
         orig = next(x for x in videos if x["id"] == v["id"])
         orig["arquivo"], orig["duracao"] = os.path.relpath(mp4, RAIZ), round(dur, 1)
+        orig["musica"] = os.path.basename(musica)[:-4] if musica else None
         print(f"OK {v['id']}  {dur:.1f}s  {len(v['cenas'])} cenas  -> {orig['arquivo']}")
     _salvar(caminho, videos)
 
