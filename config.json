@@ -7,8 +7,8 @@
   ],
   "voz": {
     "nome": "pt-BR-AntonioNeural",
-    "velocidade": "+4%",
-    "tom": "-6Hz"
+    "velocidade": "+11%",
+    "tom": "-9Hz"
   },
   "video": {
     "largura": 1080,
@@ -16,7 +16,7 @@
     "fps": 30
   },
   "musica": {
-    "volume": 0.16
+    "volume": 0.2
   },
   "tiktok": {
     "privacidade": "PUBLIC_TO_EVERYONE",
@@ -24,5 +24,6 @@
     "permitir_stitch": true,
     "permitir_comentarios": true,
     "rotulo_ia": true
-  }
+  },
+  "canal": "Desconforto Diário"
 }

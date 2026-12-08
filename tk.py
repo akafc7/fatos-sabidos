@@ -40,17 +40,20 @@ def produzir(dia, so=None):
             continue
         base = os.path.join(pasta, v["id"])
         mp3, mp4 = base + ".mp3", base + ".mp4"
+        canal = CFG["canal"]
+        v = {**v, "selo": canal.upper(), "cenas": [
+            {"fala": canal + ".", "limpo": True, "itens": [{"tipo": "marca", "t": canal}]}, *v["cenas"]]}
         texto = " ".join(c["fala"] for c in v["cenas"])
         palavras = voz.narrar(texto, mp3, CFG["voz"])
         dur = render.duracao(mp3) + 0.9
         dados = render.linha_do_tempo(v, palavras, dur)
         _salvar(base + ".json", dados)
         render.filmar(base + ".json", base + ".mudo.mp4", CFG["video"]["fps"])
-        render.montar(base + ".mudo.mp4", mp3, mp4, CFG, dur)
+        render.montar(base + ".mudo.mp4", mp3, mp4, CFG, dur, dados["impactos"])
         os.remove(base + ".mudo.mp4")
-        v["arquivo"] = os.path.relpath(mp4, RAIZ)
-        v["duracao"] = round(dur, 1)
-        print(f"OK {v['id']}  {dur:.1f}s  {len(v['cenas'])} cenas  -> {v['arquivo']}")
+        orig = next(x for x in videos if x["id"] == v["id"])
+        orig["arquivo"], orig["duracao"] = os.path.relpath(mp4, RAIZ), round(dur, 1)
+        print(f"OK {v['id']}  {dur:.1f}s  {len(v['cenas'])} cenas  -> {orig['arquivo']}")
     _salvar(caminho, videos)
 
 

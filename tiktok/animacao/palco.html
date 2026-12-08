@@ -80,6 +80,8 @@ const ITENS={
   muro(i,p,tl){let o='';const c=i.cols||3,l=i.lin||5;for(let r=0;r<l;r++)for(let k=0;k<c;k++){const q=ease((tl-r*0.12)/0.25);o+=`<rect x="${i.x-c*23+k*46+(r%2?-12:0)}" y="${GY-(r+1)*26-(1-q)*40}" width="46" height="26" ${CX} stroke-width="2.5" opacity="${q}"/>`}return o},
   texto(i,p){return T(i.t,i.x,i.y,i.fs||24,{w:i.w||700,esp:i.esp??5,op:p*(i.op||1),cor:i.cor||BR})},
   grande(i,p,tl){const fs=i.fs||120,s=lerp(i.zoom?1.5:0.85,1,ease(tl/0.5));return `<g transform="translate(540,${i.y||1010}) scale(${s})" opacity="${cl(tl/0.2)}">${T(i.t,0,0,fs,{w:900,brilho:true,cor:i.cor||BR})}</g>`},
+  marca(i,p,tl){const [a,b]=i.t.toUpperCase().split(' '),s=lerp(1.9,1,ease(tl/0.28)),tr=tl<0.5?Math.sin(tl*90)*10*(1-tl/0.5):0,w=larg(b,104)+70;
+    return `<g transform="translate(${540+tr},960) scale(${s})" opacity="${cl(tl/0.08)}">${T(a,0,-30,98,{w:900,brilho:true})}<rect x="${-w/2}" y="10" width="${w}" height="140" rx="8" fill="${BR}" filter="url(#brilho)"/>${T(b,0,118,104,{w:900,cor:'#000',esp:6})}${T('CHOQUE DE REALIDADE TODO DIA',0,215,22,{w:500,esp:8,cor:'#bbb',op:cl((tl-0.4)/0.3)})}</g>`},
   seta(i,p,tl){const dx=Math.sin(tl*5)*8;return `<path d="M${i.x+dx},${i.y} h${i.c||90} m-22,-18 l22,18 l-22,18" ${LN} stroke-width="5" opacity="${p}"/>`},
   xis(i,p){const s=lerp(2,1,ease(p));return `<g transform="translate(${i.x},${i.y}) scale(${s})" opacity="${p}"><path d="M-62,-62 L62,62 M62,-62 L-62,62" ${LN} stroke-width="13" filter="url(#brilho)"/></g>`},
 };

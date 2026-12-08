@@ -2,10 +2,9 @@
   {
     "id": "2026-12-08-01",
     "titulo": "Nunca dois dias seguidos",
-    "selo": "DISCIPLINA",
     "cenas": [
       {
-        "fala": "Levanta!",
+        "fala": "Levanta, porra!",
         "heroi": {
           "x": 300,
           "pose": "sentado",
@@ -14,10 +13,10 @@
         "itens": [
           {
             "tipo": "banner",
-            "t": "LEVANTA!",
+            "t": "LEVANTA, PORRA!",
             "x": 540,
-            "y": 800,
-            "fs": 110,
+            "y": 790,
+            "fs": 66,
             "zoom": true
           }
         ]
@@ -67,8 +66,8 @@
         ]
       },
       {
-        "fala": "Agora a sua cabeça tá dizendo que você não presta.",
-        "topo": "A VOZ NA SUA CABEÇA",
+        "fala": "Agora tá aí, com peninha de você mesmo.",
+        "topo": "PENINHA DE VOCÊ MESMO",
         "heroi": {
           "x": 300,
           "pose": "sentado",
@@ -77,7 +76,7 @@
         "itens": [
           {
             "tipo": "balao",
-            "t": "VOCÊ NÃO PRESTA",
+            "t": "COITADINHO",
             "x": 520,
             "y": 860,
             "tracejado": true
@@ -99,7 +98,7 @@
         ]
       },
       {
-        "fala": "Escuta: um dia ruim não te define.",
+        "fala": "Foda-se! Um dia ruim não te define.",
         "topo": "UM DIA RUIM NÃO TE DEFINE",
         "heroi": {
           "x": 300,
@@ -123,7 +122,7 @@
         ]
       },
       {
-        "fala": "O que te define é o dia seguinte.",
+        "fala": "O que te define é o que você faz amanhã.",
         "topo": "O DIA SEGUINTE",
         "heroi": {
           "x": 300,
@@ -146,7 +145,7 @@
         ]
       },
       {
-        "fala": "Então grava essa regra:",
+        "fala": "Então grava essa merda na cabeça:",
         "topo": "GRAVA ESSA REGRA",
         "heroi": {
           "x": 300,
@@ -156,7 +155,7 @@
         "itens": []
       },
       {
-        "fala": "nunca dois dias seguidos.",
+        "fala": "nunca dois dias seguidos!",
         "topo": "GRAVA ESSA REGRA",
         "heroi": {
           "x": 300,
@@ -174,7 +173,7 @@
         ]
       },
       {
-        "fala": "Faltou no treino hoje? Amanhã você vai.",
+        "fala": "Faltou no treino hoje? Amanhã você vai. Sem choro.",
         "topo": "FALTOU HOJE?",
         "heroi": {
           "x": 200,
@@ -195,14 +194,14 @@
               },
               {
                 "t": "TREINO DE AMANHÃ",
-                "sub": "SEM NEGOCIAR"
+                "sub": "SEM CHORO"
               }
             ]
           }
         ]
       },
       {
-        "fala": "Nem que seja por dez minutos.",
+        "fala": "Nem que seja dez minutos.",
         "topo": "NEM QUE SEJA 10 MINUTOS",
         "heroi": {
           "x": 300,
@@ -225,8 +224,8 @@
         ]
       },
       {
-        "fala": "Um dia é um acidente.",
-        "topo": "UM DIA É ACIDENTE",
+        "fala": "Um dia é vacilo.",
+        "topo": "UM DIA É VACILO",
         "heroi": {
           "x": 300,
           "pose": "pe",
@@ -243,8 +242,8 @@
         ]
       },
       {
-        "fala": "Dois dias é o começo de um novo hábito. O hábito errado.",
-        "topo": "DOIS DIAS VIRAM HÁBITO",
+        "fala": "Dois dias já é você se acostumando a ser fraco.",
+        "topo": "DOIS DIAS VIRAM COSTUME",
         "heroi": {
           "x": 300,
           "pose": "pe",
@@ -269,7 +268,7 @@
           },
           {
             "tipo": "texto",
-            "t": "O HÁBITO ERRADO",
+            "t": "COSTUME DE FRACO",
             "x": 700,
             "y": 1050,
             "apos": 0.6
@@ -277,8 +276,8 @@
         ]
       },
       {
-        "fala": "Quem vence não é quem nunca cai.",
-        "topo": "QUEM VENCE",
+        "fala": "Ninguém vence porque nunca cai.",
+        "topo": "NINGUÉM VENCE SEM CAIR",
         "heroi": {
           "x": 240,
           "pose": "pe",
@@ -292,15 +291,15 @@
             "gap": 110,
             "baloes": [
               null,
-              "NUNCA CAI?",
+              null,
               null
             ]
           }
         ]
       },
       {
-        "fala": "É quem volta mais rápido.",
-        "topo": "É QUEM VOLTA MAIS RÁPIDO",
+        "fala": "Vence quem levanta rápido pra caralho.",
+        "topo": "VENCE QUEM LEVANTA RÁPIDO",
         "heroi": {
           "x": 740,
           "pose": "pe",
@@ -315,18 +314,18 @@
         ]
       },
       {
-        "fala": "Então volta.",
+        "fala": "Então levanta.",
         "limpo": true,
         "itens": [
           {
             "tipo": "grande",
-            "t": "ENTÃO VOLTA",
+            "t": "ENTÃO LEVANTA",
             "fs": 96
           }
         ]
       },
       {
-        "fala": "Hoje.",
+        "fala": "Hoje!",
         "limpo": true,
         "itens": [
           {
@@ -338,7 +337,7 @@
         ]
       }
     ],
-    "legenda": "Um dia ruim é acidente. Dois seguidos viram hábito. 🖤 Salva pra quando você cair.",
+    "legenda": "Um dia é vacilo. Dois seguidos é costume de fraco. 🖤 Salva pra quando você cair.",
     "hashtags": [
       "disciplina",
       "mentalidade",
@@ -347,17 +346,16 @@
       "foco",
       "desenvolvimentopessoal"
     ],
-    "arquivo": "saida/2026-12-08/2026-12-08-01.mp4",
-    "duracao": 43.0
+    "duracao": 44.7,
+    "arquivo": "saida/2026-12-08/2026-12-08-01.mp4"
   },
   {
     "id": "2026-12-08-02",
     "titulo": "Você não recomeça do zero",
-    "selo": "MENTALIDADE",
     "cidade": true,
     "cenas": [
       {
-        "fala": "Para de se chamar de atrasado.",
+        "fala": "Para de chorar que tá atrasado!",
         "heroi": {
           "x": 300,
           "pose": "pe",
@@ -375,7 +373,7 @@
         ]
       },
       {
-        "fala": "Você olha pro lado e todo mundo parece estar na frente.",
+        "fala": "Você olha pro lado e tá todo mundo na sua frente.",
         "topo": "TODO MUNDO NA FRENTE",
         "heroi": {
           "x": 200,
@@ -393,7 +391,7 @@
         ]
       },
       {
-        "fala": "Carro novo. Casa nova. Vida resolvida.",
+        "fala": "Carro novo. Casa nova. Vida ganha.",
         "topo": "A VIDA DOS OUTROS",
         "heroi": {
           "x": 200,
@@ -409,7 +407,7 @@
         ]
       },
       {
-        "fala": "E você aí, começando de novo.",
+        "fala": "E você aí, começando de novo. Que merda, né?",
         "topo": "COMEÇANDO DE NOVO",
         "heroi": {
           "x": 300,
@@ -427,7 +425,7 @@
         ]
       },
       {
-        "fala": "Mas presta atenção.",
+        "fala": "Agora presta atenção, caralho.",
         "topo": "PRESTA ATENÇÃO",
         "heroi": {
           "x": 300,
@@ -437,7 +435,7 @@
         "itens": []
       },
       {
-        "fala": "Você não está voltando do zero.",
+        "fala": "Você não tá voltando do zero.",
         "topo": "NÃO É DO ZERO",
         "heroi": {
           "x": 300,
@@ -481,8 +479,8 @@
         ]
       },
       {
-        "fala": "Você está voltando da experiência.",
-        "topo": "É DA EXPERIÊNCIA",
+        "fala": "Tá voltando com casca.",
+        "topo": "VOLTANDO COM CASCA",
         "heroi": {
           "x": 300,
           "pose": "pe",
@@ -498,8 +496,8 @@
         ]
       },
       {
-        "fala": "Cada erro te mostrou um caminho que não funciona.",
-        "topo": "CADA ERRO ENSINOU",
+        "fala": "Cada porrada que você tomou te ensinou alguma coisa.",
+        "topo": "CADA PORRADA ENSINOU",
         "heroi": {
           "x": 200,
           "pose": "pe",
@@ -513,15 +511,15 @@
             "w": 540,
             "linhas": [
               {
-                "t": "ERRO UM",
+                "t": "PORRADA UM",
                 "sub": "APRENDIDO"
               },
               {
-                "t": "ERRO DOIS",
+                "t": "PORRADA DOIS",
                 "sub": "APRENDIDO"
               },
               {
-                "t": "ERRO TRÊS",
+                "t": "PORRADA TRÊS",
                 "sub": "APRENDIDO"
               }
             ]
@@ -529,8 +527,8 @@
         ]
       },
       {
-        "fala": "Quem nunca caiu ainda não sabe o que você já sabe.",
-        "topo": "VOCÊ JÁ SABE",
+        "fala": "Quem nunca apanhou da vida não sabe metade do que você sabe.",
+        "topo": "VOCÊ JÁ APANHOU DA VIDA",
         "heroi": {
           "x": 240,
           "pose": "pe",
@@ -551,7 +549,7 @@
         ]
       },
       {
-        "fala": "Eles vão tropeçar onde você já aprendeu a pular.",
+        "fala": "Vão tropeçar onde você já aprendeu a pular.",
         "topo": "ONDE VOCÊ JÁ APRENDEU",
         "heroi": {
           "x": 560,
@@ -569,7 +567,7 @@
         ]
       },
       {
-        "fala": "Não existe atrasado.",
+        "fala": "Não existe atrasado, porra!",
         "topo": "NÃO EXISTE ATRASADO",
         "heroi": {
           "x": 300,
@@ -592,8 +590,8 @@
         ]
       },
       {
-        "fala": "Existe o seu tempo.",
-        "topo": "EXISTE O SEU TEMPO",
+        "fala": "Existe quem começa e quem fica reclamando.",
+        "topo": "COMEÇA OU RECLAMA",
         "heroi": {
           "x": 300,
           "pose": "pe",
@@ -609,18 +607,18 @@
         ]
       },
       {
-        "fala": "E ele começa",
+        "fala": "Então para de reclamar e começa",
         "limpo": true,
         "itens": [
           {
             "tipo": "grande",
-            "t": "SEU TEMPO COMEÇA",
-            "fs": 76
+            "t": "PARA DE RECLAMAR",
+            "fs": 80
           }
         ]
       },
       {
-        "fala": "agora.",
+        "fala": "agora!",
         "limpo": true,
         "itens": [
           {
@@ -632,7 +630,7 @@
         ]
       }
     ],
-    "legenda": "Você não recomeça do zero. Recomeça da experiência. 🖤 Manda pra quem precisa ouvir.",
+    "legenda": "Você não tá voltando do zero. Tá voltando com casca. 🖤 Manda pra quem tá precisando ouvir.",
     "hashtags": [
       "recomecar",
       "mentalidade",
@@ -641,16 +639,15 @@
       "reflexao",
       "crescimentopessoal"
     ],
-    "arquivo": "saida/2026-12-08/2026-12-08-02.mp4",
-    "duracao": 38.8
+    "duracao": 42.9,
+    "arquivo": "saida/2026-12-08/2026-12-08-02.mp4"
   },
   {
     "id": "2026-12-08-03",
     "titulo": "Decida o dia na noite anterior",
-    "selo": "ROTINA",
     "cenas": [
       {
-        "fala": "Seu dia não começa de manhã.",
+        "fala": "Acorda pra vida!",
         "heroi": {
           "x": 300,
           "pose": "sentado",
@@ -659,16 +656,16 @@
         "itens": [
           {
             "tipo": "banner",
-            "t": "ACORDA!",
-            "x": 560,
+            "t": "ACORDA PRA VIDA!",
+            "x": 540,
             "y": 790,
-            "fs": 104,
+            "fs": 66,
             "zoom": true
           }
         ]
       },
       {
-        "fala": "Começa na noite anterior.",
+        "fala": "Seu dia não começa de manhã. Começa na noite anterior.",
         "topo": "COMEÇA NA NOITE ANTERIOR",
         "heroi": {
           "x": 300,
@@ -684,8 +681,8 @@
         ]
       },
       {
-        "fala": "Toda manhã você acorda perdido,",
-        "topo": "TODA MANHÃ",
+        "fala": "Todo dia você acorda perdido,",
+        "topo": "TODO DIA PERDIDO",
         "heroi": {
           "x": 300,
           "pose": "sentado",
@@ -707,8 +704,8 @@
         ]
       },
       {
-        "fala": "pega o celular,",
-        "topo": "PEGA O CELULAR",
+        "fala": "já mete a cara no celular,",
+        "topo": "CARA NO CELULAR",
         "heroi": {
           "x": 300,
           "pose": "sentado",
@@ -723,8 +720,8 @@
         ]
       },
       {
-        "fala": "e deixa os outros decidirem o seu dia.",
-        "topo": "OS OUTROS DECIDEM",
+        "fala": "e deixa qualquer um mandar no seu dia.",
+        "topo": "QUALQUER UM MANDA NO SEU DIA",
         "heroi": {
           "x": 240,
           "pose": "sentado",
@@ -734,8 +731,8 @@
           {
             "tipo": "pessoas",
             "n": 3,
-            "x": 600,
-            "gap": 110,
+            "x": 560,
+            "gap": 150,
             "baloes": [
               "FAZ ISSO",
               "URGENTE",
@@ -745,7 +742,7 @@
         ]
       },
       {
-        "fala": "Hoje à noite, faz diferente.",
+        "fala": "Hoje à noite você vai fazer diferente.",
         "topo": "HOJE À NOITE",
         "heroi": {
           "x": 300,
@@ -761,8 +758,8 @@
         ]
       },
       {
-        "fala": "Escreve as três tarefas mais importantes de amanhã.",
-        "topo": "TRÊS TAREFAS",
+        "fala": "Escreve as três paradas mais importantes de amanhã.",
+        "topo": "TRÊS PARADAS",
         "heroi": {
           "x": 200,
           "pose": "pe",
@@ -790,8 +787,8 @@
         ]
       },
       {
-        "fala": "Deixa a primeira já preparada.",
-        "topo": "DEIXA PRONTO",
+        "fala": "Deixa a primeira pronta. Sem desculpinha.",
+        "topo": "SEM DESCULPINHA",
         "heroi": {
           "x": 300,
           "pose": "pe",
@@ -806,14 +803,14 @@
             "linhas": [
               {
                 "t": "TUDO PRONTO",
-                "sub": "É SÓ COMEÇAR"
+                "sub": "SEM DESCULPINHA"
               }
             ]
           }
         ]
       },
       {
-        "fala": "E bota o celular longe da cama.",
+        "fala": "E joga essa porra de celular longe da cama!",
         "topo": "CELULAR LONGE",
         "heroi": {
           "x": 200,
@@ -835,8 +832,8 @@
         ]
       },
       {
-        "fala": "Quem decide o dia na véspera acorda executando.",
-        "topo": "ACORDA EXECUTANDO",
+        "fala": "Quem decide o dia na véspera acorda fazendo.",
+        "topo": "ACORDA FAZENDO",
         "heroi": {
           "x": 620,
           "pose": "pe",
@@ -851,8 +848,8 @@
         ]
       },
       {
-        "fala": "Enquanto os outros ainda estão escolhendo.",
-        "topo": "OS OUTROS AINDA ESCOLHEM",
+        "fala": "O resto acorda enrolando.",
+        "topo": "O RESTO ACORDA ENROLANDO",
         "heroi": {
           "x": 760,
           "pose": "pe",
@@ -874,30 +871,30 @@
         ]
       },
       {
-        "fala": "Cinco minutos hoje.",
+        "fala": "São cinco minutos, caralho.",
         "limpo": true,
         "itens": [
           {
             "tipo": "grande",
-            "t": "5 MINUTOS HOJE",
-            "fs": 84
+            "t": "5 MINUTOS",
+            "fs": 120
           }
         ]
       },
       {
-        "fala": "Um dia inteiro amanhã.",
+        "fala": "Faz hoje!",
         "limpo": true,
         "itens": [
           {
             "tipo": "grande",
-            "t": "AMANHÃ",
+            "t": "FAZ HOJE",
             "fs": 160,
             "zoom": true
           }
         ]
       }
     ],
-    "legenda": "Seu dia começa na noite anterior. 3 tarefas, tudo pronto, celular longe. 🖤 Salva e testa hoje.",
+    "legenda": "Seu dia começa na noite anterior. 3 tarefas, tudo pronto, celular longe. 🖤 Faz hoje.",
     "hashtags": [
       "produtividade",
       "rotina",
@@ -906,7 +903,7 @@
       "motivacao",
       "foco"
     ],
-    "arquivo": "saida/2026-12-08/2026-12-08-03.mp4",
-    "duracao": 33.5
+    "duracao": 37.4,
+    "arquivo": "saida/2026-12-08/2026-12-08-03.mp4"
   }
 ]

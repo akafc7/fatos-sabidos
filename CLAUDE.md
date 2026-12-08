@@ -1,4 +1,4 @@
-# Canal TikTok — motivação e mentalidade (pt-BR)
+# Desconforto Diário — canal TikTok de choque de realidade (pt-BR)
 
 Vídeos verticais sem rosto, em preto e branco: narração IA + animação minimalista de bonecos (estilo definido pelos vídeos de referência do dono do canal).
 Meta: 3 vídeos por dia, agendados via Postiz.
@@ -14,8 +14,10 @@ Se a narração ou o agendamento falhar, não inventar resultado: relatar o erro
 
 ## Regras de roteiro
 - 80 a 110 palavras (33 a 45 s), divididas em 13 a 18 cenas. Cada cena = uma frase curta (`fala`) de 1,5 a 4 s.
-- Tom: direto, segunda pessoa, quase uma bronca de amigo ("Levanta!", "Então por que tá parado?"). Linguagem falada ("tá", "pra").
-- Cena 1 é o gancho: uma ordem ou provocação de 1 a 5 palavras, com `banner` em `zoom`.
+- Tom (pedido do dono): agressivo, choque de realidade, linguagem popular de rua ("tá", "pra", "parada", "vacilo"). Palavrão liberado (porra, caralho, merda, foda-se), 2 a 4 por vídeo, onde dá peso — não em toda frase. A bronca é contra a desculpa e a preguiça, nunca contra grupos de pessoas, e nada de incentivar violência ou autoagressão.
+- Usar exclamação nas ordens: é o que deixa a voz mais dura.
+- A abertura "Desconforto Diário." e o selo do canal são inseridos automaticamente pelo `tk.py` (campo `canal` do `config.json`); não escrever nos roteiros.
+- Cena 1 é o gancho: uma ordem ou provocação de 1 a 5 palavras, com `banner` em `zoom` (até 16 letras com `fs` 66; mais curto pode ir até `fs` 100).
 - Meio: dor que a pessoa reconhece -> virada ("Mas presta atenção") -> regra ou passos concretos.
 - Final: duas cenas `limpo` com texto `grande`; a última é uma palavra só (AGORA, HOJE, VOLTA). A chamada (salvar, comentar, enviar) vai na legenda do post, não na narração.
 - Escrever números por extenso na `fala` (o TTS lê melhor); nos textos da tela pode usar algarismos.

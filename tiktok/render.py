@@ -22,7 +22,8 @@ def linha_do_tempo(video, palavras, dur):
     cenas[0]["ini"] = 0.0
     for a, b in zip(cenas, cenas[1:] + [{"ini": dur}]):
         a["fim"] = b["ini"]
-    return {"dur": dur, "selo": video.get("selo", ""), "cidade": video.get("cidade", False), "cenas": cenas}
+    return {"dur": dur, "selo": video.get("selo", ""),
+            "impactos": [round(c["ini"], 2) for c in cenas if any(i["tipo"] in ("marca", "banner", "grande") for i in c.get("itens", []))], "cidade": video.get("cidade", False), "cenas": cenas}
 
 
 def filmar(dados_json, mudo, fps):
@@ -38,9 +39,16 @@ def _trilha(dur, volume):
             f"afade=t=in:d=0.8,afade=t=out:st={max(0, dur - 1.0):.2f}:d=1.0,volume={volume}[mus]")
 
 
-def montar(mudo, mp3, saida, cfg, dur):
+def montar(mudo, mp3, saida, cfg, dur, impactos=()):
     filtros = [_trilha(dur, cfg["musica"]["volume"]),
-               "[1:a]loudnorm=I=-15:TP=-1.5:LRA=9,apad[voz];[voz][mus]amix=inputs=2:duration=shortest:normalize=0[a]"]
+               "[1:a]highpass=f=70,bass=g=5:f=120,treble=g=3:f=3200,"
+               "acompressor=threshold=-24dB:ratio=6:attack=3:release=60:makeup=6,"
+               "asoftclip=type=tanh:threshold=0.7,loudnorm=I=-13:TP=-1.0:LRA=6,apad[voz]"]
+    # pancada grave em cada momento de impacto (marca, faixas e palavras grandes)
+    golpes = "+".join(f"0.9*sin(2*PI*(46+40*exp(-9*(t-{t:.2f})))*(t-{t:.2f}))*exp(-5*(t-{t:.2f}))*gt(t,{t:.2f})"
+                      for t in impactos) or "0"
+    filtros.append(f"aevalsrc='{golpes}':s=44100:d={dur:.2f},volume=0.55[gol]")
+    filtros.append("[voz][mus][gol]amix=inputs=3:duration=shortest:normalize=0,alimiter=limit=0.95[a]")
     subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", mudo, "-i", mp3,
                     "-filter_complex", ";".join(filtros), "-map", "0:v", "-map", "[a]", "-t", f"{dur:.2f}",
                     "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "6M", "-bufsize", "12M",
