@@ -82,6 +82,8 @@ const ITENS={
   grande(i,p,tl){const fs=i.fs||120,s=lerp(i.zoom?1.5:0.85,1,ease(tl/0.5));return `<g transform="translate(540,${i.y||1010}) scale(${s})" opacity="${cl(tl/0.2)}">${T(i.t,0,0,fs,{w:900,brilho:true,cor:i.cor||BR})}</g>`},
   marca(i,p,tl){const [a,b]=i.t.toUpperCase().split(' '),s=lerp(1.9,1,ease(tl/0.28)),tr=tl<0.5?Math.sin(tl*90)*10*(1-tl/0.5):0,w=larg(b,104)+70;
     return `<g transform="translate(${540+tr},960) scale(${s})" opacity="${cl(tl/0.08)}">${T(a,0,-30,98,{w:900,brilho:true})}<rect x="${-w/2}" y="10" width="${w}" height="140" rx="8" fill="${BR}" filter="url(#brilho)"/>${T(b,0,118,104,{w:900,cor:'#000',esp:6})}${(i.sub||[]).map((l,k)=>T(l,0,222+k*44,24,{w:k?800:500,esp:6,cor:k?'#fff':'#ccc',op:cl((tl-0.15-k*0.12)/0.2)})).join('')}</g>`},
+  contagem(i,p,tl,dur){const ns=i.ns||[5,4,3,2,1],passo=dur/ns.length,k=Math.min(ns.length-1,Math.floor(tl/passo)),l=tl-k*passo;
+    return `<g transform="translate(${i.x},${i.y}) scale(${lerp(1.7,1,ease(l/0.18))})" opacity="${cl(l/0.06)}">${T(ns[k],0,0,i.fs||230,{w:900,brilho:true})}</g>`},
   seta(i,p,tl){const dx=Math.sin(tl*5)*8;return `<path d="M${i.x+dx},${i.y} h${i.c||90} m-22,-18 l22,18 l-22,18" ${LN} stroke-width="5" opacity="${p}"/>`},
   xis(i,p){const s=lerp(2,1,ease(p));return `<g transform="translate(${i.x},${i.y}) scale(${s})" opacity="${p}"><path d="M-62,-62 L62,62 M62,-62 L-62,62" ${LN} stroke-width="13" filter="url(#brilho)"/></g>`},
 };

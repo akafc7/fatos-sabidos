@@ -14,7 +14,7 @@ Se a narração ou o agendamento falhar, não inventar resultado: relatar o erro
 
 ## Regras de roteiro
 - Ritmo (pedido do dono): fala rápida e contínua, sem pausas — o `tk.py` corta o silêncio entre frases (corte seco). Não desacelerar a voz nem inserir respiros.
-- 110 a 150 palavras (28 a 40 s), divididas em 16 a 24 cenas. Cada cena = uma frase curta (`fala`) de 1 a 2,5 s.
+- 90 a 120 palavras (30 a 40 s com abertura e encerramento), divididas em 16 a 24 cenas. Cada cena = uma frase curta (`fala`) de 1 a 2,5 s.
 - Tom (pedido do dono): agressivo, choque de realidade, linguagem popular de rua ("tá", "pra", "parada", "vacilo"). Palavrão liberado (porra, caralho, merda, foda-se), 2 a 4 por vídeo, onde dá peso — não em toda frase. A bronca é contra a desculpa e a preguiça, nunca contra grupos de pessoas, e nada de incentivar violência ou autoagressão.
 - Voz escolhida pelo dono: Antonio (pt-BR nativa), +16%, sem alterar tom nem saturar — ele rejeitou as multilíngues por sotaque de gringo e a versão tratada por soar robótica. Não mudar sem pedido.
 - Usar exclamação nas ordens: é o que deixa a voz mais dura.
@@ -37,7 +37,7 @@ Se a narração ou o agendamento falhar, não inventar resultado: relatar o erro
 ## Formato de cena
 `{"fala", "topo", "heroi": {"x", "pose": "pe"|"sentado", "brilho", "pulo"} ou ausente, "limpo": true (sem chão), "itens": [...]}`
 Os itens entram em sequência; `"apos": 0..1` fixa a entrada como fração da cena; `"fica": true` evita o fade de saída.
-Itens (`tipo`): `banner` (t,x,y,fs,zoom) · `balao` (t,x,y,tracejado) · `pessoas` (n,x,gap,baloes[],coroa,op) · `lista` (x,y,w,linhas[{t,sub,ok}]) · `calendario` (t,x,y,fs) · `relogio` (x,y,vel) · `despertador` · `celular` (x,y) · `porta` (x,abre) · `grafico` (x,y,pts) · `bateria` (x,y) · `trofeu` (x) · `moedas` (x,n) · `muro` (x,cols,lin) · `lua` (x,y) · `zzz` · `seta` (x,y,c) · `xis` (x,y) · `texto` (t,x,y,fs) · `grande` (t,fs,zoom).
+Itens (`tipo`): `banner` (t,x,y,fs,zoom) · `balao` (t,x,y,tracejado) · `pessoas` (n,x,gap,baloes[],coroa,op) · `lista` (x,y,w,linhas[{t,sub,ok}]) · `calendario` (t,x,y,fs) · `relogio` (x,y,vel) · `despertador` · `celular` (x,y) · `porta` (x,abre) · `grafico` (x,y,pts) · `bateria` (x,y) · `trofeu` (x) · `moedas` (x,n) · `muro` (x,cols,lin) · `lua` (x,y) · `zzz` · `seta` (x,y,c) · `xis` (x,y) · `texto` (t,x,y,fs) · `contagem` (x,y,ns: números grandes em sequência) · `grande` (t,fs,zoom).
 Novos objetos: acrescentar uma função em `ITENS` no arquivo `tiktok/animacao/palco.html`.
 
 ## Peças

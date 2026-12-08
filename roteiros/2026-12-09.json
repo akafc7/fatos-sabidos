@@ -1,0 +1,1083 @@
+[
+  {
+    "id": "2026-12-09-01",
+    "titulo": "Você não tá cansado, tá enrolando",
+    "musica": "greed",
+    "cenas": [
+      {
+        "fala": "Você não tá cansado!",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "banner",
+            "t": "CANSADO?",
+            "x": 560,
+            "y": 790,
+            "fs": 100,
+            "zoom": true
+          }
+        ]
+      },
+      {
+        "fala": "Você tá perdido.",
+        "topo": "VOCÊ TÁ PERDIDO",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "texto",
+            "t": "? ? ?",
+            "x": 300,
+            "y": 880,
+            "fs": 34
+          }
+        ]
+      },
+      {
+        "fala": "Dorme oito horas e acorda morto.",
+        "topo": "DORME E ACORDA MORTO",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.35
+        },
+        "itens": [
+          {
+            "tipo": "lua",
+            "x": 520,
+            "y": 820
+          },
+          {
+            "tipo": "zzz",
+            "x": 340,
+            "y": 900
+          }
+        ]
+      },
+      {
+        "fala": "Toma café, energético, e nada.",
+        "topo": "CAFÉ, ENERGÉTICO, NADA",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.35
+        },
+        "itens": [
+          {
+            "tipo": "bateria",
+            "x": 700,
+            "y": 900,
+            "dur": 9
+          }
+        ]
+      },
+      {
+        "fala": "Sabe por quê?",
+        "topo": "SABE POR QUÊ?",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.5
+        },
+        "itens": []
+      },
+      {
+        "fala": "Porque cansaço de verdade vem de trabalho.",
+        "topo": "CANSAÇO DE VERDADE",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.5
+        },
+        "itens": [
+          {
+            "tipo": "muro",
+            "x": 700,
+            "cols": 3,
+            "lin": 5
+          }
+        ]
+      },
+      {
+        "fala": "O seu vem de enrolar.",
+        "topo": "O SEU VEM DE ENROLAR",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "celular",
+            "x": 700,
+            "y": 790
+          }
+        ]
+      },
+      {
+        "fala": "Três horas de tela rolando merda.",
+        "topo": "3 HORAS DE TELA",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "relogio",
+            "x": 700,
+            "y": 900,
+            "vel": 9
+          },
+          {
+            "tipo": "texto",
+            "t": "3 HORAS",
+            "x": 700,
+            "y": 1020
+          }
+        ]
+      },
+      {
+        "fala": "Dez abas abertas e nenhuma tarefa fechada.",
+        "topo": "NENHUMA TAREFA FECHADA",
+        "heroi": {
+          "x": 200,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "lista",
+            "x": 650,
+            "y": 770,
+            "w": 540,
+            "linhas": [
+              {
+                "t": "TAREFA UM",
+                "sub": "PELA METADE",
+                "ok": false
+              },
+              {
+                "t": "TAREFA DOIS",
+                "sub": "PELA METADE",
+                "ok": false
+              },
+              {
+                "t": "TAREFA TRÊS",
+                "sub": "NEM COMEÇOU",
+                "ok": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "Isso não cansa o corpo.",
+        "topo": "NÃO CANSA O CORPO",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": []
+      },
+      {
+        "fala": "Cansa a cabeça, porra!",
+        "topo": "CANSA A CABEÇA",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.3
+        },
+        "itens": [
+          {
+            "tipo": "balao",
+            "t": "AMANHÃ EU FAÇO",
+            "x": 560,
+            "y": 830,
+            "tracejado": true
+          },
+          {
+            "tipo": "balao",
+            "t": "DEPOIS",
+            "x": 740,
+            "y": 930,
+            "tracejado": true
+          },
+          {
+            "tipo": "balao",
+            "t": "TÔ SEM TEMPO",
+            "x": 580,
+            "y": 1030,
+            "tracejado": true
+          }
+        ]
+      },
+      {
+        "fala": "Quer energia? Presta atenção.",
+        "topo": "QUER ENERGIA?",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": []
+      },
+      {
+        "fala": "Escolhe uma coisa. Uma.",
+        "topo": "ESCOLHE UMA COISA",
+        "heroi": {
+          "x": 200,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "lista",
+            "x": 660,
+            "y": 850,
+            "w": 500,
+            "linhas": [
+              {
+                "t": "UMA TAREFA",
+                "sub": "SÓ ELA",
+                "ok": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "E termina hoje.",
+        "topo": "TERMINA HOJE",
+        "heroi": {
+          "x": 200,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "lista",
+            "x": 660,
+            "y": 850,
+            "w": 500,
+            "apos": 0,
+            "linhas": [
+              {
+                "t": "UMA TAREFA",
+                "sub": "TERMINADA"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "Sem celular do lado.",
+        "topo": "SEM CELULAR DO LADO",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "celular",
+            "x": 700,
+            "y": 790,
+            "apos": 0
+          },
+          {
+            "tipo": "xis",
+            "x": 700,
+            "y": 945,
+            "apos": 0.35
+          }
+        ]
+      },
+      {
+        "fala": "Sem desculpa.",
+        "topo": "SEM DESCULPA",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "banner",
+            "t": "SEM DESCULPA",
+            "x": 620,
+            "y": 860,
+            "fs": 62
+          }
+        ]
+      },
+      {
+        "fala": "Quem termina uma tarefa ganha gás pra próxima.",
+        "topo": "TERMINAR DÁ GÁS",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "bateria",
+            "x": 700,
+            "y": 900,
+            "dur": 1.3
+          }
+        ]
+      },
+      {
+        "fala": "Quem enrola o dia inteiro deita destruído sem ter feito nada.",
+        "topo": "ENROLAR TE DESTRÓI",
+        "heroi": {
+          "x": 240,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "pessoas",
+            "n": 2,
+            "x": 640,
+            "gap": 130,
+            "op": 0.5
+          },
+          {
+            "tipo": "zzz",
+            "x": 700,
+            "y": 880
+          }
+        ]
+      },
+      {
+        "fala": "Então para de falar que tá cansado.",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "PARA DE FALAR",
+            "fs": 96
+          }
+        ]
+      },
+      {
+        "fala": "E termina!",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "TERMINA",
+            "fs": 150,
+            "zoom": true
+          }
+        ]
+      }
+    ],
+    "legenda": "Você não tá cansado. Tá enrolando. Escolhe uma tarefa e termina hoje. 🖤 Manda pra quem vive cansado.",
+    "hashtags": [
+      "disciplina",
+      "foco",
+      "produtividade",
+      "mentalidade",
+      "motivacao",
+      "choquederealidade"
+    ],
+    "arquivo": "saida/2026-12-09/2026-12-09-01.mp4",
+    "duracao": 37.8
+  },
+  {
+    "id": "2026-12-09-02",
+    "titulo": "5 segundos de coragem",
+    "musica": "lord-knows",
+    "cidade": true,
+    "cenas": [
+      {
+        "fala": "Para de pensar!",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "banner",
+            "t": "PARA DE PENSAR!",
+            "x": 540,
+            "y": 790,
+            "fs": 66,
+            "zoom": true
+          }
+        ]
+      },
+      {
+        "fala": "Você sabe exatamente o que tem que fazer.",
+        "topo": "VOCÊ SABE O QUE FAZER",
+        "heroi": {
+          "x": 200,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "lista",
+            "x": 660,
+            "y": 850,
+            "w": 500,
+            "linhas": [
+              {
+                "t": "A TAREFA",
+                "sub": "VOCÊ SABE QUAL É",
+                "ok": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "Só que toda vez você começa a negociar.",
+        "topo": "COMEÇA A NEGOCIAR",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "balao",
+            "t": "MAS...",
+            "x": 480,
+            "y": 900,
+            "tracejado": true
+          }
+        ]
+      },
+      {
+        "fala": "Só mais cinco minutinhos.",
+        "topo": "SÓ MAIS 5 MINUTINHOS",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "despertador",
+            "x": 700,
+            "y": 900
+          }
+        ]
+      },
+      {
+        "fala": "Amanhã eu começo.",
+        "topo": "AMANHÃ EU COMEÇO",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "calendario",
+            "t": "AMANHÃ",
+            "x": 700,
+            "y": 900,
+            "fs": 30
+          }
+        ]
+      },
+      {
+        "fala": "Hoje não tô bem.",
+        "topo": "HOJE NÃO TÔ BEM",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.35
+        },
+        "itens": [
+          {
+            "tipo": "balao",
+            "t": "HOJE NÃO DÁ",
+            "x": 520,
+            "y": 880,
+            "tracejado": true
+          }
+        ]
+      },
+      {
+        "fala": "Seu cérebro é um covarde do caralho.",
+        "topo": "SEU CÉREBRO É COVARDE",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.35
+        },
+        "itens": [
+          {
+            "tipo": "balao",
+            "t": "FICA AÍ",
+            "x": 520,
+            "y": 830,
+            "tracejado": true
+          },
+          {
+            "tipo": "balao",
+            "t": "TÁ FRIO",
+            "x": 720,
+            "y": 930,
+            "tracejado": true
+          },
+          {
+            "tipo": "balao",
+            "t": "DEPOIS",
+            "x": 540,
+            "y": 1030,
+            "tracejado": true
+          }
+        ]
+      },
+      {
+        "fala": "Ele quer te manter no sofá, seguro e medíocre.",
+        "topo": "SEGURO E MEDÍOCRE",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.3
+        },
+        "itens": [
+          {
+            "tipo": "zzz",
+            "x": 340,
+            "y": 900
+          }
+        ]
+      },
+      {
+        "fala": "Então não dá tempo pra ele.",
+        "topo": "NÃO DÁ TEMPO PRA ELE",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.6
+        },
+        "itens": [
+          {
+            "tipo": "relogio",
+            "x": 700,
+            "y": 900,
+            "vel": 12
+          }
+        ]
+      },
+      {
+        "fala": "Conta: cinco, quatro, três, dois, um.",
+        "topo": "CONTA",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.8
+        },
+        "itens": [
+          {
+            "tipo": "contagem",
+            "x": 700,
+            "y": 980,
+            "apos": 0.14
+          }
+        ]
+      },
+      {
+        "fala": "E levanta!",
+        "topo": "E LEVANTA",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1,
+          "pulo": true
+        },
+        "itens": []
+      },
+      {
+        "fala": "Sem pensar. Sem sentir vontade.",
+        "topo": "SEM PENSAR",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "balao",
+            "t": "VONTADE",
+            "x": 700,
+            "y": 900,
+            "tracejado": true,
+            "apos": 0.3
+          },
+          {
+            "tipo": "xis",
+            "x": 700,
+            "y": 900,
+            "apos": 0.6
+          }
+        ]
+      },
+      {
+        "fala": "Vontade não vem antes.",
+        "topo": "VONTADE NÃO VEM ANTES",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": []
+      },
+      {
+        "fala": "Vem depois que você começa, porra!",
+        "topo": "VEM DEPOIS QUE COMEÇA",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "grafico",
+            "x": 580,
+            "y": 1040
+          }
+        ]
+      },
+      {
+        "fala": "Cinco segundos de coragem.",
+        "topo": "5 SEGUNDOS DE CORAGEM",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "bateria",
+            "x": 700,
+            "y": 900,
+            "dur": 1.1
+          }
+        ]
+      },
+      {
+        "fala": "É isso que separa você de quem faz.",
+        "topo": "VOCÊ E QUEM FAZ",
+        "heroi": {
+          "x": 220,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "muro",
+            "x": 520,
+            "cols": 1,
+            "lin": 5
+          },
+          {
+            "tipo": "pessoas",
+            "n": 1,
+            "x": 780,
+            "coroa": true
+          }
+        ]
+      },
+      {
+        "fala": "Então conta.",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "ENTÃO CONTA",
+            "fs": 100
+          }
+        ]
+      },
+      {
+        "fala": "E vai!",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "VAI",
+            "fs": 230,
+            "zoom": true
+          }
+        ]
+      }
+    ],
+    "legenda": "Seu cérebro vai negociar. Não dá tempo pra ele: 5, 4, 3, 2, 1 e levanta. 🖤 Salva pra amanhã cedo.",
+    "hashtags": [
+      "disciplina",
+      "procrastinacao",
+      "mentalidade",
+      "motivacao",
+      "habitos",
+      "choquederealidade"
+    ],
+    "arquivo": "saida/2026-12-09/2026-12-09-02.mp4",
+    "duracao": 35.4
+  },
+  {
+    "id": "2026-12-09-03",
+    "titulo": "Ninguém vem te salvar",
+    "musica": "need-for-speed",
+    "cenas": [
+      {
+        "fala": "Ninguém vem te salvar!",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "banner",
+            "t": "NINGUÉM VEM!",
+            "x": 540,
+            "y": 790,
+            "fs": 80,
+            "zoom": true
+          }
+        ]
+      },
+      {
+        "fala": "Você tá aí esperando.",
+        "topo": "VOCÊ TÁ ESPERANDO",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "relogio",
+            "x": 700,
+            "y": 900,
+            "vel": 1.5
+          }
+        ]
+      },
+      {
+        "fala": "Esperando a oportunidade bater na porta.",
+        "topo": "ESPERANDO A OPORTUNIDADE",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "porta",
+            "x": 740
+          }
+        ]
+      },
+      {
+        "fala": "Esperando alguém acreditar em você.",
+        "topo": "ALGUÉM ACREDITAR",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.45
+        },
+        "itens": [
+          {
+            "tipo": "pessoas",
+            "n": 2,
+            "x": 640,
+            "gap": 130,
+            "op": 0.5
+          }
+        ]
+      },
+      {
+        "fala": "Esperando a segunda-feira perfeita.",
+        "topo": "A SEGUNDA PERFEITA",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "calendario",
+            "t": "SEG",
+            "x": 700,
+            "y": 900
+          }
+        ]
+      },
+      {
+        "fala": "Deixa eu te contar uma coisa.",
+        "topo": "DEIXA EU TE CONTAR",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.5
+        },
+        "itens": []
+      },
+      {
+        "fala": "Ninguém tá pensando em você.",
+        "topo": "NINGUÉM PENSA EM VOCÊ",
+        "heroi": {
+          "x": 200,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "pessoas",
+            "n": 3,
+            "x": 540,
+            "gap": 150,
+            "baloes": [
+              "EU",
+              "EU",
+              "EU"
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "Tá todo mundo ocupado com a própria vida.",
+        "topo": "CADA UM NA SUA",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "celular",
+            "x": 700,
+            "y": 790
+          }
+        ]
+      },
+      {
+        "fala": "Seu chefe não vai te descobrir.",
+        "topo": "SEU CHEFE NÃO VAI",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "pessoas",
+            "n": 1,
+            "x": 720,
+            "coroa": true
+          },
+          {
+            "tipo": "xis",
+            "x": 720,
+            "y": 860,
+            "apos": 0.5
+          }
+        ]
+      },
+      {
+        "fala": "Sua família não vai te carregar pra sempre.",
+        "topo": "NINGUÉM TE CARREGA",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "pessoas",
+            "n": 2,
+            "x": 660,
+            "gap": 120,
+            "op": 0.6
+          }
+        ]
+      },
+      {
+        "fala": "E a sorte não sabe nem onde você mora.",
+        "topo": "A SORTE NÃO SABE",
+        "heroi": {
+          "x": 300,
+          "pose": "sentado",
+          "brilho": 0.4
+        },
+        "itens": [
+          {
+            "tipo": "porta",
+            "x": 740
+          },
+          {
+            "tipo": "texto",
+            "t": "? ? ?",
+            "x": 740,
+            "y": 930,
+            "fs": 34
+          }
+        ]
+      },
+      {
+        "fala": "A porta não vai abrir sozinha, caralho!",
+        "topo": "A PORTA NÃO ABRE SOZINHA",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 0.8
+        },
+        "itens": [
+          {
+            "tipo": "porta",
+            "x": 740,
+            "apos": 0,
+            "fica": true
+          }
+        ]
+      },
+      {
+        "fala": "Você que tem que meter o pé.",
+        "topo": "METE O PÉ",
+        "heroi": {
+          "x": 600,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "porta",
+            "x": 740,
+            "abre": true,
+            "apos": 0
+          }
+        ]
+      },
+      {
+        "fala": "Sozinho. Com medo. Sem garantia.",
+        "topo": "SOZINHO. COM MEDO.",
+        "heroi": {
+          "x": 200,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "lista",
+            "x": 660,
+            "y": 770,
+            "w": 500,
+            "linhas": [
+              {
+                "t": "SOZINHO"
+              },
+              {
+                "t": "COM MEDO"
+              },
+              {
+                "t": "SEM GARANTIA"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fala": "É uma merda? É.",
+        "topo": "É UMA MERDA? É.",
+        "heroi": {
+          "x": 300,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": []
+      },
+      {
+        "fala": "Mas é a única saída que existe.",
+        "topo": "A ÚNICA SAÍDA",
+        "heroi": {
+          "x": 240,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "seta",
+            "x": 400,
+            "y": 960,
+            "c": 220
+          },
+          {
+            "tipo": "porta",
+            "x": 800,
+            "abre": true
+          }
+        ]
+      },
+      {
+        "fala": "Quem para de esperar começa a andar.",
+        "topo": "COMEÇA A ANDAR",
+        "heroi": {
+          "x": 540,
+          "pose": "pe",
+          "brilho": 1
+        },
+        "itens": [
+          {
+            "tipo": "grafico",
+            "x": 700,
+            "y": 1080
+          }
+        ]
+      },
+      {
+        "fala": "Então para de esperar.",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "PARA DE ESPERAR",
+            "fs": 84
+          }
+        ]
+      },
+      {
+        "fala": "E anda!",
+        "limpo": true,
+        "itens": [
+          {
+            "tipo": "grande",
+            "t": "ANDA",
+            "fs": 210,
+            "zoom": true
+          }
+        ]
+      }
+    ],
+    "legenda": "Ninguém vem te salvar. A porta não abre sozinha. 🖤 Marca quem tá esperando a segunda-feira perfeita.",
+    "hashtags": [
+      "mentalidade",
+      "responsabilidade",
+      "motivacao",
+      "disciplina",
+      "superacao",
+      "choquederealidade"
+    ],
+    "arquivo": "saida/2026-12-09/2026-12-09-03.mp4",
+    "duracao": 37.8
+  }
+]
